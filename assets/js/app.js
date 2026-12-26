@@ -6175,9 +6175,12 @@
   function initTrends() {
     refreshBtn.addEventListener('click', async () => {
       setRefreshLoading(true);
+      const started = Date.now();
       try {
         await syncAndLoadActiveFeed(true);
       } finally {
+        const elapsed = Date.now() - started;
+        if (elapsed < 600) await new Promise((r) => setTimeout(r, 600 - elapsed));
         setRefreshLoading(false);
       }
     });
