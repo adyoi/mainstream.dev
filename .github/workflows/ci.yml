@@ -1,0 +1,69 @@
+﻿name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate static site
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check assets/js/data.js
+          node --check assets/js/app.js
+          node --check scripts/validate.js
+
+      - name: Validate data
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/validate.js
+
+      - name: Verify required files exist
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f index.html
+          test -f assets/css/styles.css
+          test -f assets/js/data.js
+          test -f assets/js/app.js
+          echo "Required files are present."
+
+      - name: Basic HTML sanity checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -q 'id="categoryTabs"' index.html
+          grep -q 'id="cardsGrid"' index.html
+          grep -q 'assets/js/data.js' index.html
+          grep -q 'assets/js/app.js' index.html
+          grep -q 'assets/css/styles.css' index.html
+          echo "HTML markers found."
+
+      - name: Basic asset checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -q 'MAINSTREAM_DATA' assets/js/data.js
+          grep -q 'CATEGORY_META' assets/js/data.js
+          grep -q 'fetchWithTimeout' assets/js/app.js
+          grep -q '.cards-grid' assets/css/styles.css
+          echo "Asset checks passed."

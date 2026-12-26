@@ -1,0 +1,66 @@
+﻿name: Deploy to GitHub Pages
+
+# GitHub Pages melayani langsung dari branch `main` (root).
+# Job deploy Actions hanya dijalankan bila variabel repo PAGES_ACTIONS_DEPLOY=true
+# dan Pages source diubah ke "GitHub Actions".
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate static site
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/data.js
+          node --check assets/js/app.js
+          node --check scripts/validate.js
+
+      - name: Validate data
+        run: node scripts/validate.js
+
+  deploy:
+    name: Deploy static site
+    if: ${{ vars.PAGES_ACTIONS_DEPLOY == 'true' }}
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
