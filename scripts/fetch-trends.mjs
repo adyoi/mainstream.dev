@@ -172,8 +172,8 @@ function parseHackerNewsApi(text) {
 function isBadTitle(title) {
   const t = clean(title);
   if (/^(home|about|login|sign in|sign up|privacy|terms|contact|docs|blog|pricing|features|changelog|careers|jobs|sponsor|advertise|subscribe|search|menu|close|skip.*|all|categories|topics|trending|new|top|archive|live|directory|directories|submit|today|yesterday|this week|this month|open source|github|twitter|x|discord|rss)$/i.test(t)) return true;
-  if (/^(site index|skip to|back to|view all|see all|load more|show more|read more|main content|join beta)$/i.test(t)) return true;
-  if (/site index for ai|skip to main content/i.test(t)) return true;
+  if (/^(site index|skip to|back to|view all|see all|load more|show more|read more|main content|join beta|details|pinned)$/i.test(t)) return true;
+  if (/site index for ai|skip to main content|how to use this site|^pinned/i.test(t)) return true;
   return t.length < 3;
 }
 
@@ -190,6 +190,48 @@ function isContentUrl(url, baseUrl) {
     if ((path.match(/\//g) || []).length >= 2) return true;
     return false;
   } catch { return false; }
+}
+
+function parseStarHistory(html) {
+  const items = []; const seen = new Set();
+  const re = /href="(\/blog\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html)) !== null && items.length < 10) {
+    const slug = m[1];
+    if (slug.replace(/\/+$/, '') === '/blog') continue;
+    const text = clean(m[2].replace(/<[^>]+>/g, ' '));
+    if (!text || text.length < 6 || text.length > 160) continue;
+    if (/how to use/i.test(text)) continue;
+    const key = slug.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const dm = text.match(/(.*?)([A-Z][a-z]{2}\s+\d{1,2},\s+202\d)$/);
+    const title = dm ? clean(dm[1]) : text;
+    const date = dm ? dm[2] : '';
+    items.push({ title, url: 'https://www.star-history.com' + slug, meta: date || 'Blog Star History' });
+  }
+  return uniq(items);
+}
+
+function parseOpenTrend(html) {
+  const items = []; const seen = new Set();
+  const re = /href="(\/project\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html)) !== null && items.length < 10) {
+    const slug = m[1];
+    const text = clean(m[2].replace(/<[^>]+>/g, ' '));
+    if (!text || text.length < 2 || text.length > 80) continue;
+    if (/^(details|view|open|visit|github)$/i.test(text)) continue;
+    const key = slug.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const after = html.slice(m.index, m.index + 600);
+    const descM = after.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
+    let desc = descM ? clean(descM[1].replace(/<[^>]+>/g, ' ')) : '';
+    if (desc.length > 110) desc = desc.slice(0, 107) + '...';
+    items.push({ title: text, url: 'https://opentrend.org' + slug, meta: desc || 'opentrend.org' });
+  }
+  return uniq(items);
 }
 
 function parseGenericLinks(html, baseUrl) {
@@ -231,24 +273,26 @@ function parseRepoRanker(html) {
 
 function parseGitGem(html) {
   const items = [];
-  const re = /<h2[^>]*>([\s\S]*?)<\/h2>[\s\S]{0,800}?href="(https:\/\/github\.com\/[^"]+)"|<h2[^>]*>([\s\S]*?)<\/h2>/gi;
-  let m; const seen = new Set();
-  // simpler: find h2 then look ahead for github link
+  const seen = new Set();
   const h2re = /<h[23][^>]*>([\s\S]*?)<\/h[23]>/gi;
+  let m;
   while ((m = h2re.exec(html)) !== null && items.length < 10) {
-    const raw = clean(m[1].replace(/<[^>]+>/g,' '));
-    if (!raw || /^(popular|topics)$/i.test(raw)) continue;
-    // split "name  description"
-    const parts = raw.split(/\s{2,}| ? | ? /);
+    const raw = clean(m[1].replace(/<[^>]+>/g, ' '));
+    if (!raw || /^(popular|topics|git gem)$/i.test(raw)) continue;
+    const parts = raw.split(/\s{2,}|\s[??-]\s/);
     const name = clean(parts[0]);
     const desc = clean(parts.slice(1).join(' '));
     if (!name || name.length < 2 || name.length > 80) continue;
-    const key = name.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
-    const after = html.slice(m.index, m.index + 1200);
-    const gh = after.match(/href="(https:\/\/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+))"/);
-    const url = gh ? gh[1] : absUrl('/' + name.toLowerCase().replace(/[^a-z0-9]+/g,'-'), 'https://gitgem.dev');
-    const meta = desc ? (desc.length > 100 ? desc.slice(0,97)+'...' : desc) : 'Proyek pilihan GitGem';
-    items.push({ title: gh ? gh[2].replace('/', ' / ') : name, url, meta });
+    const key = name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const after = html.slice(m.index, m.index + 1500);
+    const link = after.match(/href="(https:\/\/(?:t\.me|github\.com)\/[^"]+)"/);
+    const url = link ? link[1] : 'https://gitgem.dev/';
+    const ghName = url.match(/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)/);
+    const title = ghName ? ghName[1].replace('/', ' / ') : name;
+    const meta = desc ? (desc.length > 110 ? desc.slice(0, 107) + '...' : desc) : 'Proyek pilihan GitGem';
+    items.push({ title, url, meta });
   }
   return uniq(items);
 }
@@ -346,7 +390,7 @@ const SOURCES = [
   { key: 'github', name: 'GitHub Trending', periods: ['daily','weekly','monthly'], url: (p) => `https://github.com/trending?since=${p}`, parser: parseGithubTrending },
   { key: 'upstar', name: 'Upstar', periods: ['daily','weekly','monthly'], url: (p) => p === 'weekly' ? 'https://upstar.dev/' : `https://upstar.dev/?period=${p}`, parser: parseUpstar },
   { key: 'trendshift', name: 'Trendshift', periods: ['daily','weekly','monthly'], url: (p) => `https://trendshift.io/${p === 'daily' ? '' : p}`, parser: parseTrendshift },
-  { key: 'opentrend', name: 'OpenTrend', url: 'https://opentrend.org/ranking', parser: (t,u) => parseGenericLinks(t,u) },
+  { key: 'opentrend', name: 'OpenTrend', url: 'https://opentrend.org/ranking', parser: (t) => parseOpenTrend(t) },
   { key: 'reporanker', name: 'RepoRanker', url: 'https://reporanker.com/leaderboard', parser: (t) => parseRepoRanker(t) },
   { key: 'gitgem', name: 'GitGem', url: 'https://gitgem.dev/', parser: (t) => parseGitGem(t) },
   { key: 'starhistory', name: 'Star History', url: 'https://www.star-history.com/blog', parser: (t,u) => parseGenericLinks(t,u) },

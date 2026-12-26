@@ -559,12 +559,7 @@
       "url": "https://opentrend.org/ranking",
       "items": [
         {
-          "title": "简体中文",
-          "url": "https://opentrend.org/zh/ranking",
-          "meta": "opentrend.org"
-        },
-        {
-          "title": "Details",
+          "title": "n8n",
           "url": "https://opentrend.org/project/n8n",
           "meta": "opentrend.org"
         },
@@ -581,6 +576,11 @@
         {
           "title": "draw.io Desktop",
           "url": "https://opentrend.org/project/drawio-desktop",
+          "meta": "opentrend.org"
+        },
+        {
+          "title": "ECC",
+          "url": "https://opentrend.org/project/ecc",
           "meta": "opentrend.org"
         },
         {
@@ -672,52 +672,52 @@
       "items": [
         {
           "title": "skills",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/356",
           "meta": "rules for coding agents that strip AI slop from user interfaces"
         },
         {
           "title": "Bloodshot",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/355",
           "meta": "a film studio in code: 3D, path tracing, compositing, editing and sound"
         },
         {
           "title": "Kiri",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/354",
           "meta": "a native macOS text editor for quick edits, huge logs and files over SSH"
         },
         {
           "title": "GitX",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/353",
           "meta": "a native macOS Git client with changelists, worktrees and AI commit messages"
         },
         {
           "title": "Kanz",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/352",
           "meta": "a cash-on-delivery storefront in French and Arabic for Algerian shops"
         },
         {
           "title": "Agent Supervisor",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/351",
           "meta": "a local dashboard for watching and steering Claude Code sessions"
         },
         {
           "title": "DSH Go",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/350",
           "meta": "one app for DeepSeek Harness and other coding agents on phones and computers"
         },
         {
           "title": "Better Auth",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/349",
           "meta": "framework-agnostic authentication and authorization for TypeScript"
         },
         {
           "title": "Awakening of Mono",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/348",
           "meta": "a native Windows, Linux and Android port of Shadow of the Colossus"
         },
         {
           "title": "Agent HUD",
-          "url": "https://gitgem.dev/",
+          "url": "https://t.me/gitgemdev/347",
           "meta": "quotas, sessions and approvals for Claude Code, Codex and 25 more agents"
         }
       ]
@@ -727,54 +727,54 @@
       "url": "https://www.star-history.com/blog",
       "items": [
         {
-          "title": "How to Use",
-          "url": "https://www.star-history.com/blog/how-to-use-github-star-history",
-          "meta": "star-history.com"
-        },
-        {
-          "title": "How to use this site",
-          "url": "https://www.star-history.com/blog/how-to-use-github-star-history",
-          "meta": "star-history.com"
-        },
-        {
-          "title": "Pinned📕 How to use GitHub Star History",
-          "url": "https://www.star-history.com/blog/how-to-use-github-star-history",
-          "meta": "star-history.com"
-        },
-        {
-          "title": "Star History in 2026: A Year in ReviewDec 23, 2026",
+          "title": "Star History in 2026: A Year in Review",
           "url": "https://www.star-history.com/blog/star-history-2026",
-          "meta": "star-history.com"
+          "meta": "Dec 23, 2026"
         },
         {
-          "title": "Star History Monthly December 2026 | The Year in AI Code ReviewDec 16, 2026",
+          "title": "Star History Monthly December 2026 | The Year in AI Code Review",
           "url": "https://www.star-history.com/blog/ai-code-review-2026",
-          "meta": "star-history.com"
+          "meta": "Dec 16, 2026"
         },
         {
-          "title": "Star History Monthly November 2026 | MemoryNov 30, 2026",
+          "title": "Star History Monthly November 2026 | Memory",
           "url": "https://www.star-history.com/blog/memory",
-          "meta": "star-history.com"
+          "meta": "Nov 30, 2026"
         },
         {
-          "title": "Star History Monthly October 2026 | ExecutionOct 31, 2026",
+          "title": "Star History Monthly October 2026 | Execution",
           "url": "https://www.star-history.com/blog/execution",
-          "meta": "star-history.com"
+          "meta": "Oct 31, 2026"
         },
         {
-          "title": "Star History Monthly September 2026 | OutputSep 30, 2026",
+          "title": "Star History Monthly September 2026 | Output",
           "url": "https://www.star-history.com/blog/output",
-          "meta": "star-history.com"
+          "meta": "Sep 30, 2026"
         },
         {
-          "title": "The New GitHub Star History APISep 5, 2026",
+          "title": "The New GitHub Star History API",
           "url": "https://www.star-history.com/blog/new-github-star-history-api",
-          "meta": "star-history.com"
+          "meta": "Sep 5, 2026"
         },
         {
-          "title": "DeepSeek Harness Beats OpenClaw as the Fastest Repo to 200K StarsSep 2, 2026",
+          "title": "DeepSeek Harness Beats OpenClaw as the Fastest Repo to 200K Stars",
           "url": "https://www.star-history.com/blog/deepseek-harness-beats-openclaw-fastest-200k-stars",
-          "meta": "star-history.com"
+          "meta": "Sep 2, 2026"
+        },
+        {
+          "title": "Star History Monthly August 2026 | Harness",
+          "url": "https://www.star-history.com/blog/harness",
+          "meta": "Aug 31, 2026"
+        },
+        {
+          "title": "Star History Monthly July 2026 | Building Blocks",
+          "url": "https://www.star-history.com/blog/building-blocks",
+          "meta": "Jul 31, 2026"
+        },
+        {
+          "title": "GitHub Has Restricted Access to Star Data",
+          "url": "https://www.star-history.com/blog/github-stargazer-api-restriction",
+          "meta": "Jul 6, 2026"
         }
       ]
     },
@@ -915,7 +915,7 @@
           "meta": "saascity.io"
         },
         {
-          "title": "Raileon Business CheckupScore your Google profile, website and email safety vs 3 nearby competitors",
+          "title": "Raileon Business Checkup",
           "url": "https://raileon.com/tools/business-checkup?ref=saascity.io",
           "meta": "saascity.io"
         },
