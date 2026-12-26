@@ -169,22 +169,122 @@ function parseHackerNewsApi(text) {
   } catch { return []; }
 }
 
+function isBadTitle(title) {
+  const t = clean(title);
+  if (/^(home|about|login|sign in|sign up|privacy|terms|contact|docs|blog|pricing|features|changelog|careers|jobs|sponsor|advertise|subscribe|search|menu|close|skip.*|all|categories|topics|trending|new|top|archive|live|directory|directories|submit|today|yesterday|this week|this month|open source|github|twitter|x|discord|rss)$/i.test(t)) return true;
+  if (/^(site index|skip to|back to|view all|see all|load more|show more|read more|main content|join beta)$/i.test(t)) return true;
+  if (/site index for ai|skip to main content/i.test(t)) return true;
+  return t.length < 3;
+}
+
+function isContentUrl(url, baseUrl) {
+  try {
+    const u = new URL(url);
+    const baseHost = new URL(baseUrl).hostname.replace(/^www\./,'');
+    const host = u.hostname.replace(/^www\./,'');
+    const path = u.pathname.replace(/\/+$/, '') || '/';
+    if (/llms\.txt|\/feed\/?$|\/rss\/?$|#main-content|\/sitemap/i.test(url)) return false;
+    if (host === baseHost && (path === '/' || /^\/(about|pricing|login|signup|sign-up|tags|categories|topics|search|submit|advertise|newsletter|blog|docs|privacy|terms|contact)$/i.test(path))) return false;
+    if (/github\.com\/[^/]+\/[^/]+/.test(url)) return true;
+    if (/\/(r|repo|repos|posts|p|item|projects|startup|startups|launches|product|products|articles|blog)\//i.test(path)) return true;
+    if ((path.match(/\//g) || []).length >= 2) return true;
+    return false;
+  } catch { return false; }
+}
+
 function parseGenericLinks(html, baseUrl) {
   const items = []; const seen = new Set();
   const re = /<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
   let m;
-  while ((m = re.exec(html)) !== null && items.length < 20) {
+  while ((m = re.exec(html)) !== null && items.length < 30) {
     const url = absUrl(m[1], baseUrl);
     const title = clean(m[2].replace(/<[^>]+>/g, ''));
     if (!url || !title || title.length < 4 || title.length > 120) continue;
-    if (/^(home|about|login|sign in|sign up|privacy|terms|contact|docs|blog|pricing|features|changelog|careers|jobs|sponsor|advertise|subscribe|search)$/i.test(title)) continue;
+    if (isBadTitle(title)) continue;
     if (!/^https?:\/\//i.test(url)) continue;
-    const host = new URL(baseUrl).hostname.replace(/^www\./,'');
-    if (!url.includes(host) && !/github\.com/.test(url)) continue;
+    if (!isContentUrl(url, baseUrl)) continue;
     const key = title.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
-    items.push({ title, url, meta: host });
+    items.push({ title, url, meta: new URL(baseUrl).hostname.replace(/^www\./,'') });
   }
   return uniq(items).slice(0, 10);
+}
+
+function parseRepoRanker(html) {
+  const items = [];
+  const re = /href="https:\/\/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)"/g;
+  let m; const seen = new Set();
+  while ((m = re.exec(html)) !== null && items.length < 10) {
+    const full = m[1];
+    if (seen.has(full.toLowerCase())) continue;
+    seen.add(full.toLowerCase());
+    // grab nearby text for context
+    const around = clean(html.slice(Math.max(0,m.index-150), m.index+500).replace(/<[^>]+>/g,' '));
+    const langM = around.match(/\b(TypeScript|JavaScript|Python|Rust|Go|Java|C\+\+|C#|PHP|Ruby|Swift|Kotlin|Dart|Shell|Vue|Elixir)\b/);
+    const starM = around.match(/([0-9][0-9,\.]*)\s*stars?/i);
+    const parts = [];
+    if (langM) parts.push(langM[1]);
+    if (starM) parts.push('? ' + starM[1]);
+    items.push({ title: full.replace('/', ' / '), url: 'https://github.com/' + full, meta: parts.join(' ? ') || 'Trending di RepoRanker' });
+  }
+  return uniq(items);
+}
+
+function parseGitGem(html) {
+  const items = [];
+  const re = /<h2[^>]*>([\s\S]*?)<\/h2>[\s\S]{0,800}?href="(https:\/\/github\.com\/[^"]+)"|<h2[^>]*>([\s\S]*?)<\/h2>/gi;
+  let m; const seen = new Set();
+  // simpler: find h2 then look ahead for github link
+  const h2re = /<h[23][^>]*>([\s\S]*?)<\/h[23]>/gi;
+  while ((m = h2re.exec(html)) !== null && items.length < 10) {
+    const raw = clean(m[1].replace(/<[^>]+>/g,' '));
+    if (!raw || /^(popular|topics)$/i.test(raw)) continue;
+    // split "name  description"
+    const parts = raw.split(/\s{2,}| ? | ? /);
+    const name = clean(parts[0]);
+    const desc = clean(parts.slice(1).join(' '));
+    if (!name || name.length < 2 || name.length > 80) continue;
+    const key = name.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
+    const after = html.slice(m.index, m.index + 1200);
+    const gh = after.match(/href="(https:\/\/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+))"/);
+    const url = gh ? gh[1] : absUrl('/' + name.toLowerCase().replace(/[^a-z0-9]+/g,'-'), 'https://gitgem.dev');
+    const meta = desc ? (desc.length > 100 ? desc.slice(0,97)+'...' : desc) : 'Proyek pilihan GitGem';
+    items.push({ title: gh ? gh[2].replace('/', ' / ') : name, url, meta });
+  }
+  return uniq(items);
+}
+
+function parseBetaList(html) {
+  const items = []; const seen = new Set();
+  const re = /href="(\/startups\/[^"?#]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html)) !== null && items.length < 10) {
+    const slug = m[1];
+    if (/\/(testflight|beta)$/i.test(slug)) continue;
+    const title = clean(m[2].replace(/<[^>]+>/g,' '));
+    if (!title || isBadTitle(title) || title.length < 2 || title.length > 80) continue;
+    const url = absUrl(slug, 'https://betalist.com');
+    const key = title.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
+    // try to grab tagline nearby
+    const around = clean(html.slice(m.index, m.index+400).replace(/<[^>]+>/g,' '));
+    let tagline = around.replace(title,'').trim();
+    tagline = tagline.split(/\s{2,}/).map(s=>s.trim()).find(s=>s.length>15 && s.length<120 && !/^join beta$/i.test(s)) || '';
+    items.push({ title, url, meta: tagline || 'Startup early-stage di BetaList' });
+  }
+  return uniq(items);
+}
+
+function parseStartupBase(html) {
+  const items = []; const seen = new Set();
+  const re = /href="(\/products\/[^"?#]+)"[^>]*>/gi;
+  let m;
+  while ((m = re.exec(html)) !== null && items.length < 20) {
+    const slug = m[1];
+    const name = slug.split('/').pop().replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+    if (!name || isBadTitle(name)) continue;
+    const key = name.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
+    items.push({ title: name, url: absUrl(slug,'https://startupbase.io'), meta: 'Produk di StartupBase' });
+  }
+  return uniq(items).slice(0,10);
 }
 
 async function fetchSource({ key, name, url, periods, parser }) {
@@ -247,13 +347,13 @@ const SOURCES = [
   { key: 'upstar', name: 'Upstar', periods: ['daily','weekly','monthly'], url: (p) => p === 'weekly' ? 'https://upstar.dev/' : `https://upstar.dev/?period=${p}`, parser: parseUpstar },
   { key: 'trendshift', name: 'Trendshift', periods: ['daily','weekly','monthly'], url: (p) => `https://trendshift.io/${p === 'daily' ? '' : p}`, parser: parseTrendshift },
   { key: 'opentrend', name: 'OpenTrend', url: 'https://opentrend.org/ranking', parser: (t,u) => parseGenericLinks(t,u) },
-  { key: 'reporanker', name: 'RepoRanker', url: 'https://reporanker.com/leaderboard', parser: (t,u) => parseGenericLinks(t,u) },
-  { key: 'gitgem', name: 'GitGem', url: 'https://gitgem.dev/', parser: (t,u) => parseGenericLinks(t,u) },
+  { key: 'reporanker', name: 'RepoRanker', url: 'https://reporanker.com/leaderboard', parser: (t) => parseRepoRanker(t) },
+  { key: 'gitgem', name: 'GitGem', url: 'https://gitgem.dev/', parser: (t) => parseGitGem(t) },
   { key: 'starhistory', name: 'Star History', url: 'https://www.star-history.com/blog', parser: (t,u) => parseGenericLinks(t,u) },
   { key: 'hellogithub', name: 'HelloGitHub', url: 'https://hellogithub.com/rss', parser: (t) => parseRssItems(t) },
-  { key: 'startupbase', name: 'StartupBase', url: 'https://startupbase.io/', parser: (t,u) => parseGenericLinks(t,u) },
+  { key: 'startupbase', name: 'StartupBase', url: 'https://startupbase.io/', parser: (t) => parseStartupBase(t) },
   { key: 'saascity', name: 'SaaSCity', url: 'https://saascity.io/', parser: (t,u) => parseGenericLinks(t,u) },
-  { key: 'betalist', name: 'BetaList', url: 'https://betalist.com/', parser: (t,u) => parseGenericLinks(t,u) },
+  { key: 'betalist', name: 'BetaList', url: 'https://betalist.com/', parser: (t) => parseBetaList(t) },
 ];
 
 async function main() {
