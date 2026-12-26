@@ -1115,6 +1115,10 @@ html[data-theme="light"] .brand-mark {
   font-family: var(--mono);
 }
 
+.trend-note-row { list-style: none; padding: 10px 0 0; border-top: 1px dashed var(--border); margin-top: 2px; }
+.trend-note-inline { font-size: 11px; color: var(--text-muted); line-height: 1.6; }
+
+
 .trends-note {
   margin-top: 20px;
   padding: 14px 16px;

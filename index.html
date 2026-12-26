@@ -44,7 +44,7 @@
         <div class="header-stats" id="headerStats" aria-label="Ringkasan">
           <button type="button" class="header-chip header-chip-btn" id="headerStatLang">25 Bahasa</button>
           <button type="button" class="header-chip header-chip-btn" id="headerStatCat">36 Kategori</button>
-          <button type="button" class="header-chip header-chip-btn" id="headerStatSrc">13 Sumber tren</button>
+          <button type="button" class="header-chip header-chip-btn" id="headerStatSrc">11 Sumber tren</button>
         </div>
       </div>
 
@@ -78,7 +78,7 @@
           <span class="stat-label">Kategori</span>
         </div>
         <div class="stat">
-          <span class="stat-value" id="statSources">13</span>
+          <span class="stat-value" id="statSources">11</span>
           <span class="stat-label">Sumber tren</span>
         </div>
       </div>
@@ -262,10 +262,6 @@
                 <option value="count-desc">Item terbanyak</option>
                 <option value="count-asc">Item tersedikit</option>
               </select>
-              <label class="filter-field filter-field-check" for="globalSearchToggle">
-                <input id="globalSearchToggle" type="checkbox">
-                <span>Cari semua kategori</span>
-              </label>
               <label class="filter-field filter-field-check" for="officialOnlyToggle">
                 <input id="officialOnlyToggle" type="checkbox">
                 <span>Tautan resmi saja</span>
@@ -340,7 +336,7 @@
       <div class="feed-shell">
         <div class="feed-tabs-head">
           <span class="feed-tabs-label">Pilih sumber</span>
-          <span class="feed-tabs-count" id="feedTabsCount">13 sumber</span>
+          <span class="feed-tabs-count" id="feedTabsCount">11 sumber</span>
         </div>
         <div class="feed-tabs" id="feedTabs" role="tablist" aria-label="Sumber tren">
           <button class="feed-tab active" type="button" role="tab" aria-controls="panel-feed" aria-selected="true" tabindex="0" data-feed="github" aria-pressed="true">GitHub Trending</button>
@@ -351,11 +347,9 @@
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="gitgem" aria-pressed="false">GitGem</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="starhistory" aria-pressed="false">Star History</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="hellogithub" aria-pressed="false">HelloGitHub</button>
-          <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="libhunt" aria-pressed="false">LibHunt</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="startupbase" aria-pressed="false">StartupBase</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="saascity" aria-pressed="false">SaaSCity</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="betalist" aria-pressed="false">BetaList</button>
-          <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="producthunt" aria-pressed="false">Product Hunt</button>
         </div>
 
         <article class="trend-panel feed-panel" id="panel-feed">
@@ -392,7 +386,7 @@
       </div>
       <p class="trends-note">
         <span class="note-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 10.5v5M12 7.5h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span>Panel tren mencoba <code>fetch()</code> langsung dan proxy CORS secara paralel, lalu menyimpan hasil live di sesi browser. Jika akses dibatasi, snapshot kurasi ditampilkan — gunakan tautan "Lihat sumber" untuk data terbaru di situs asal.</span>
+        <span>Panel tren mencoba <code>fetch()</code> langsung + proxy CORS (paralel). Jika diblokir, dipakai snapshot tren otomatis (<code>assets/data/trends.json</code>, diperbarui GitHub Actions) lalu fallback kurasi lokal ? gunakan tautan "Lihat sumber" untuk data terbaru.</span>
       </p>
     </section>
   </main>

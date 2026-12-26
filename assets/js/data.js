@@ -8297,38 +8297,6 @@ window.MAINSTREAM_DATA = {
         "meta": "TypeScript · Komponen UI reusable"
       }
     ],
-    "libhunt": [
-      {
-        "title": "LibHunt",
-        "url": "https://www.libhunt.com/",
-        "meta": "Perbandingan dan tren library populer per ekosistem"
-      },
-      {
-        "title": "Vite",
-        "url": "https://vite.dev/",
-        "meta": "Build tool frontend cepat"
-      },
-      {
-        "title": "FastAPI",
-        "url": "https://fastapi.tiangolo.com/",
-        "meta": "Web framework Python modern"
-      },
-      {
-        "title": "Prisma",
-        "url": "https://www.prisma.io/",
-        "meta": "ORM TypeScript/JavaScript"
-      },
-      {
-        "title": "Axum",
-        "url": "https://github.com/tokio-rs/axum",
-        "meta": "Web framework Rust"
-      },
-      {
-        "title": "Drizzle ORM",
-        "url": "https://orm.drizzle.team/",
-        "meta": "ORM TypeScript ringan"
-      }
-    ],
     "startupbase": [
       {
         "title": "StartupBase",
@@ -8423,38 +8391,6 @@ window.MAINSTREAM_DATA = {
         "title": "Dify",
         "url": "https://dify.ai/",
         "meta": "Platform aplikasi LLM"
-      }
-    ],
-    "producthunt": [
-      {
-        "title": "Cursor",
-        "url": "https://www.producthunt.com/posts/cursor",
-        "meta": "AI code editor untuk produktivitas developer"
-      },
-      {
-        "title": "Supabase",
-        "url": "https://www.producthunt.com/posts/supabase",
-        "meta": "Open source Firebase alternative"
-      },
-      {
-        "title": "Raycast",
-        "url": "https://www.producthunt.com/posts/raycast",
-        "meta": "Launcher produktivitas untuk Mac"
-      },
-      {
-        "title": "Warp",
-        "url": "https://www.producthunt.com/posts/warp",
-        "meta": "Terminal modern untuk developer"
-      },
-      {
-        "title": "Linear",
-        "url": "https://www.producthunt.com/posts/linear",
-        "meta": "Issue tracking untuk tim produk"
-      },
-      {
-        "title": "Vercel",
-        "url": "https://www.producthunt.com/posts/vercel",
-        "meta": "Platform frontend untuk deploy cepat"
       }
     ]
   },

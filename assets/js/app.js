@@ -52,6 +52,47 @@
   };
   const FALLBACK_TRENDS = DATA.FALLBACK_TRENDS || {};
   const FALLBACK_SNAPSHOT_DATE = DATA.FALLBACK_SNAPSHOT_DATE || '';
+  let REMOTE_TRENDS = null;
+
+  async function loadRemoteTrends() {
+    try {
+      const res = await fetch('assets/data/trends.json', { cache: 'no-store' });
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (data && typeof data === 'object' && data.sources) {
+        REMOTE_TRENDS = data;
+        return data;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  function getFallbackSnapshotDate() {
+    if (REMOTE_TRENDS && (REMOTE_TRENDS.snapshotDate || REMOTE_TRENDS.updatedAt)) {
+      return String(REMOTE_TRENDS.snapshotDate || REMOTE_TRENDS.updatedAt).slice(0, 10);
+    }
+    return FALLBACK_SNAPSHOT_DATE;
+  }
+
+  function getRemoteFeedItems(feedKey, feed) {
+    if (!REMOTE_TRENDS || !REMOTE_TRENDS.sources) return [];
+    const src = REMOTE_TRENDS.sources[feedKey];
+    if (!src) return [];
+    const period = getFeedPeriod(feed);
+    if (period && src.periods && src.periods[period] && Array.isArray(src.periods[period].items) && src.periods[period].items.length) {
+      return src.periods[period].items;
+    }
+    if (Array.isArray(src.items) && src.items.length) return src.items;
+    return [];
+  }
+
+  function getFallbackItems(feedKey, feed) {
+    const remote = normalizeFeedItems(getRemoteFeedItems(feedKey, feed));
+    if (remote.length) return { items: remote, source: 'remote' };
+    const local = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
+    if (local.length) return { items: local, source: 'local' };
+    return { items: [], source: 'none' };
+  }
 
   // --------------------------------------------------
   // STATE
@@ -83,9 +124,6 @@
         }
         if (typeof prefs.trendshiftPeriod === 'string' && ['daily', 'weekly', 'monthly', 'yearly'].includes(prefs.trendshiftPeriod)) {
           trendshiftPeriod = prefs.trendshiftPeriod;
-        }
-        if (typeof prefs.producthuntPeriod === 'string' && ['daily','weekly','monthly'].includes(prefs.producthuntPeriod)) {
-          producthuntPeriod = prefs.producthuntPeriod;
         }
         if (typeof prefs.upstarPeriod === 'string' && ['daily','weekly','monthly'].includes(prefs.upstarPeriod)) {
           upstarPeriod = prefs.upstarPeriod;
@@ -119,7 +157,7 @@
 
   function savePrefs() {
     try {
-      const prefs = { activeCategory, viewMode, githubPeriod, trendshiftPeriod, producthuntPeriod, upstarPeriod, activeFeed, searchQuery, globalSearch, searchScope, sortMode, officialOnly, themeMode };
+      const prefs = { activeCategory, viewMode, githubPeriod, trendshiftPeriod, upstarPeriod, activeFeed, searchQuery, globalSearch, searchScope, sortMode, officialOnly, themeMode };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
     } catch (_) {
       // ignore storage errors
@@ -4822,7 +4860,6 @@
   // --------------------------------------------------
   let githubPeriod = 'daily';
   let trendshiftPeriod = 'daily'; // default Trendshift: daily
-  let producthuntPeriod = 'daily';
   let upstarPeriod = 'weekly';
   let activeFeed = 'github';
   const feedCache = {};
@@ -4853,11 +4890,6 @@
     };
     return map[p] || map.daily;
   }
-  function getProductHuntUrl(period) {
-    const p = period || producthuntPeriod || 'daily';
-    if (['daily','weekly','monthly'].includes(p)) return 'https://www.producthunt.com/leaderboard/' + p;
-    return 'https://www.producthunt.com/leaderboard/daily';
-  }
 
   const FEEDS = {
     github: {
@@ -4883,18 +4915,6 @@
       get period() { return upstarPeriod; },
       setPeriod(p) { upstarPeriod = p; },
       parser: parseUpstar
-    },
-    producthunt: {
-      key: 'producthunt',
-      name: 'Product Hunt',
-      get url() { return getProductHuntUrl(producthuntPeriod); },
-      get sub() { return 'producthunt.com/leaderboard · ' + producthuntPeriod; },
-      desc: 'Produk baru yang lagi ramai dipilih komunitas Product Hunt.',
-      icon: 'ph',
-      periods: ['daily', 'weekly', 'monthly'],
-      get period() { return producthuntPeriod; },
-      setPeriod(p) { producthuntPeriod = p; },
-      parser: parseProductHunt
     },
     trendshift: {
       key: 'trendshift',
@@ -4952,15 +4972,6 @@
       desc: 'Leaderboard repository berdasarkan sinyal popularitas/tren (RepoRanker).',
       icon: 'rank',
       parser: parseRepoRanker
-    },
-    libhunt: {
-      key: 'libhunt',
-      name: 'LibHunt',
-      url: 'https://www.libhunt.com/',
-      sub: 'libhunt.com',
-      desc: 'Perbandingan dan tren library/project populer per ekosistem.',
-      icon: 'open',
-      parser: parseGenericLinks
     },
     startupbase: {
       key: 'startupbase',
@@ -5040,14 +5051,15 @@
       </li>
     `;
   }
-  function renderFeedItems(items) {
+  function renderFeedItems(items, options) {
     const list = document.getElementById('feedList');
     if (!list) return;
     if (!items || items.length === 0) {
       renderFeedError('Tidak ada item yang bisa dibaca saat ini.');
       return;
     }
-    list.innerHTML = items.slice(0, 8).map((item, index) => `
+    const note = options && options.note;
+    list.innerHTML = items.slice(0, 10).map((item, index) => `
       <li class="trend-item">
         <span class="trend-rank">${String(index + 1).padStart(2, '0')}</span>
         <div class="trend-item-body">
@@ -5055,7 +5067,7 @@
           ${item.meta ? `<span class="trend-item-meta">${escapeHtml(item.meta)}</span>` : ''}
         </div>
       </li>
-    `).join('');
+    `).join('') + (note ? `<li class="trend-note-row"><span class="trend-note-inline">${escapeHtml(note)}</span></li>` : '');
   }
 
   function iconForFeed(icon) {
@@ -5251,12 +5263,15 @@
         const stars = cleanText(row.querySelector('.u-tot')?.textContent || '');
         const desc = cleanText(row.querySelector('.u-desc')?.textContent || '');
         const topic = cleanText(row.querySelector('.u-tin')?.textContent || '');
+        const rowText = cleanText(row.textContent || '');
+        const deltaM = rowText.match(/\+([0-9][0-9,.]*)\b/);
         const parts = [];
         if (lang) parts.push(lang);
-        if (stars) parts.push('★ ' + stars.replace(/\s*stars?\s*/i, '').trim());
+        if (stars) parts.push('? ' + stars.replace(/\s*stars?\s*/i, '').trim());
+        if (deltaM) parts.push('+' + deltaM[1] + ' / periode');
         if (topic) parts.push(topic);
         if (desc) parts.push(desc.length > 90 ? desc.slice(0, 87) + '...' : desc);
-        push(full, 'https://github.com/' + full.replace(/\s*\/\s*/g, '/'), parts.join(' · '));
+        push(full, 'https://github.com/' + full.replace(/\s*\/\s*/g, '/'), parts.join(' ? '));
       });
     } catch (_) {}
 
@@ -5353,60 +5368,6 @@
       }
     }
     return items;
-  }
-
-  function parseProductHunt(html) {
-    const items = [];
-    const seen = new Set();
-    const seenUrl = new Set();
-    const push = (title, url, meta) => {
-      title = cleanText(title).replace(/^\d+\.\s*/, '').trim();
-      url = absolutizeUrl(url, 'https://www.producthunt.com');
-      if (!title || !url) return;
-      if (!/producthunt\.com\/posts\//.test(url)) return;
-      if (title.length < 2 || title.length > 100) return;
-      if (/^(comments?|visit|upvote|vote|follow|login|sign up|\d+)$/i.test(title)) return;
-      const key = title.toLowerCase();
-      const ukey = url.toLowerCase().replace(/[#?].*$/, '');
-      if (seen.has(key) || seenUrl.has(ukey)) return;
-      seen.add(key); seenUrl.add(ukey);
-      items.push({ title, url: ukey, meta: cleanText(meta).slice(0, 100) || 'Produk di Product Hunt' });
-    };
-
-    // HTML
-    try {
-      const doc = new DOMParser().parseFromString(String(html || ''), 'text/html');
-      const candidates = Array.from(doc.querySelectorAll('a[href*="/posts/"]'));
-      candidates.forEach((a) => {
-        if (items.length >= 10) return;
-        const href = a.getAttribute('href') || '';
-        if (!href.includes('/posts/')) return;
-        const title = cleanText(a.textContent);
-        if (!title) return;
-        let meta = '';
-        const container = a.closest('section, article, li, div');
-        if (container) {
-          const p = Array.from(container.querySelectorAll('p, [class*="tagline"], [class*="description"]'))
-            .map(el => cleanText(el.textContent))
-            .find(t => t && t.length > 10 && t.toLowerCase() !== title.toLowerCase());
-          if (p) meta = p.length > 90 ? p.slice(0, 87) + '...' : p;
-        }
-        push(title, href, meta);
-      });
-    } catch (_) {}
-
-    // Markdown/plain fallback
-    if (items.length === 0) {
-      const lines = String(html || '').split(/\n/).map(l => l.replace(/^[#\-\*\s]+/, '').trim()).filter(Boolean);
-      for (const line of lines) {
-        if (items.length >= 10) break;
-        const m = line.match(/\[([^\]]{2,100})\]\((https?:\/\/www\.producthunt\.com\/posts\/[^)\s]+)\)/i)
-          || line.match(/\[([^\]]{2,100})\]\((\/posts\/[^)\s]+)\)/i);
-        if (m) push(m[1], m[2], 'Produk di Product Hunt');
-      }
-    }
-
-    return items.slice(0, 10);
   }
 
   function parseTrendshift(html) {
@@ -6020,8 +5981,8 @@
   const feedControllers = {};
 
   function snapshotUpdatedText(period) {
-    const base = 'Snapshot kurasi' + (FALLBACK_SNAPSHOT_DATE ? ' · ' + FALLBACK_SNAPSHOT_DATE : '');
-    return period ? base + ' · ' + period : base;
+    const base = 'Snapshot kurasi' + (getFallbackSnapshotDate() ? ' ? ' + getFallbackSnapshotDate() : '');
+    return period ? base + ' ? ' + period : base;
   }
 
   function readSessionCache(cacheKey) {
@@ -6077,7 +6038,7 @@
 
     if (!force && feedCache[cacheKey] && activeFeed === feedKey) {
       const cached = feedCache[cacheKey];
-      renderFeedItems(cached.items);
+      renderFeedItems(cached.items, cached.status === 'fallback' ? { note: 'Live fetch dibatasi (CORS/rate limit). Menampilkan snapshot.' } : undefined);
       setFeedStatus(cached.status, cached.label);
       setFeedUpdated(cached.status === 'ok' ? cached.updatedAt : snapshotUpdatedText(getFeedPeriod(feed)));
       return;
@@ -6130,23 +6091,25 @@
       let status = 'ok';
       let label = via === 'direct' ? 'Live' : 'Live (proxy)';
       if (!items.length) {
-        items = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
+        const fb = getFallbackItems(feedKey, feed);
+        items = fb.items;
         status = items.length ? 'fallback' : 'error';
-        label = items.length ? 'Snapshot' : 'Gagal';
+        label = items.length ? (fb.source === 'remote' ? 'Snapshot (auto)' : 'Snapshot') : 'Gagal';
       }
       const payload = { items, status, label, updatedAt: status === 'ok' ? new Date() : null };
       feedCache[cacheKey] = payload;
       if (status === 'ok') writeSessionCache(cacheKey, payload);
 
       if (activeFeed === feedKey) {
-        if (items.length) renderFeedItems(items); else renderFeedError('Sumber tidak bisa dibaca saat ini.');
+        if (items.length) renderFeedItems(items, status === 'fallback' ? { note: 'Live fetch dibatasi (CORS/rate limit). Menampilkan snapshot.' } : undefined); else renderFeedError('Sumber tidak bisa dibaca saat ini.');
         setFeedStatus(status, label);
         setFeedUpdated(status === 'ok' ? payload.updatedAt : snapshotUpdatedText(getFeedPeriod(feed)));
       }
     } catch (err) {
       if (token !== loadTokens[feedKey]) return;
-      const items = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
-      const payload = { items, status: items.length ? 'fallback' : 'error', label: items.length ? 'Snapshot' : 'Gagal', updatedAt: null };
+      const fb = getFallbackItems(feedKey, feed);
+      const items = fb.items;
+      const payload = { items, status: items.length ? 'fallback' : 'error', label: items.length ? (fb.source === 'remote' ? 'Snapshot (auto)' : 'Snapshot') : 'Gagal', updatedAt: null };
       feedCache[cacheKey] = payload;
       if (activeFeed === feedKey) {
         if (items.length) renderFeedItems(items); else renderFeedError('Gagal memuat sumber ini.');
@@ -6373,7 +6336,7 @@
     });
   }
 
-  function init() {
+  async function init() {
     loadPrefs();
     initTheme();
     initHeaderShortcuts();
@@ -6384,6 +6347,7 @@
     initExport();
     // Apply active category from prefs to tab UI
     setActiveCategory(activeCategory);
+    await loadRemoteTrends();
     initTrends();
   }
 

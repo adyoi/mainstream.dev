@@ -5,7 +5,7 @@ One-page static site (HTML + CSS + Vanilla JS) untuk kurasi ekosistem bahasa pem
 ## Isi
 - **25 bahasa** populer + **36 kategori** ekosistem (runtime, toolchain, package manager, package registry, build tool, web/desktop/mobile framework, ORM, database, object storage, search engine, messaging/queue, email/notifications, jobs/scheduling, testing, linter/formatter, CI/CD, observability, analytics/BI, security/appsec, auth/identity, feature flags/config, AI agent, data/ML, hosting/deploy, IaC/DevOps, gateway/proxy, API/protocol, realtime/collaboration, state management, CMS/headless, docs/API docs, game/graphics, template/dashboard)
 - Pencarian/filter (scope, sort, reset), tampilan grid/tabel, export JSON
-- Sinyal tren komunitas (13 sumber, best-effort fetch + proxy CORS + fallback snapshot bertanggal): GitHub Trending, Upstar, Trendshift, OpenTrend, RepoRanker, GitGem, Star History, HelloGitHub, LibHunt, StartupBase, SaaSCity, BetaList, Product Hunt
+- Sinyal tren komunitas (11 sumber, best-effort live fetch + proxy CORS + snapshot otomatis via GitHub Actions + fallback lokal bertanggal): GitHub Trending, Upstar, Trendshift, OpenTrend, RepoRanker, GitGem, Star History, HelloGitHub, StartupBase, SaaSCity, BetaList
 - Tema dark/light (toggle)
 
 ## Struktur
