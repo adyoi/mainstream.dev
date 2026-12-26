@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:54:11.484Z",
+  "updatedAt": "2026-12-26T17:41:34.536Z",
   "snapshotDate": "2026-12-26",
   "sources": {
     "github": {
@@ -7,54 +7,54 @@
       "url": "https://github.com/trending?since=weekly",
       "items": [
         {
-          "title": "sponsors / Leonxlnx",
-          "url": "https://github.com/sponsors/Leonxlnx",
-          "meta": "TypeScript · ★ 13,196 · fork 818 · 9,306 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
+          "title": "google / GNM",
+          "url": "https://github.com/google/GNM",
+          "meta": "Python · ★ 10,107 · fork 933 · 7,767 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
         },
         {
-          "title": "deepseek-ai / 3FS",
-          "url": "https://github.com/deepseek-ai/3FS",
-          "meta": "C++ · ★ 12,832 · fork 1,345 · 2,137 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
+          "title": "sponsors / Leonxlnx",
+          "url": "https://github.com/sponsors/Leonxlnx",
+          "meta": "TypeScript · ★ 13,544 · fork 844 · 9,306 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
         },
         {
           "title": "kalil0321 / reverse-api-engineer",
           "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "meta": "Python · ★ 11,916 · fork 1,098 · 4,978 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+          "meta": "Python · ★ 12,518 · fork 1,155 · 4,978 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+        },
+        {
+          "title": "deepseek-ai / 3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "meta": "C++ · ★ 12,869 · fork 1,347 · 2,137 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
         },
         {
           "title": "sponsors / fastrepl",
           "url": "https://github.com/sponsors/fastrepl",
-          "meta": "Rust · ★ 14,536 · fork 1,068 · 4,169 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
-        },
-        {
-          "title": "shanraisshan / claude-code-best-practice",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "meta": "HTML · ★ 75,967 · fork 7,338 · 2,788 stars this week · from vibe coding to agentic engineering - practice makes claude perfect"
+          "meta": "Rust · ★ 14,632 · fork 1,074 · 4,169 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
         },
         {
           "title": "NVIDIA / garak",
           "url": "https://github.com/NVIDIA/garak",
-          "meta": "Python · ★ 13,282 · fork 1,945 · 2,675 stars this week · the LLM vulnerability scanner"
+          "meta": "Python · ★ 13,324 · fork 1,954 · 2,675 stars this week · the LLM vulnerability scanner"
         },
         {
           "title": "HKUDS / Vibe-Trading",
           "url": "https://github.com/HKUDS/Vibe-Trading",
-          "meta": "Python · ★ 43,786 · fork 6,876 · 3,482 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
+          "meta": "Python · ★ 43,889 · fork 6,894 · 3,482 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
         },
         {
           "title": "sponsors / sickn33",
           "url": "https://github.com/sponsors/sickn33",
-          "meta": "Python · ★ 55,104 · fork 7,887 · 3,351 stars this week · 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
+          "meta": "Python · ★ 55,181 · fork 7,902 · 3,351 stars this week · 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
         },
         {
-          "title": "Ray-lea / Argus",
-          "url": "https://github.com/Ray-lea/Argus",
-          "meta": "Rust · ★ 37,753 · fork 1,232 · 11,506 stars this week · 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+          "title": "Thysrael / Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "meta": "Python · ★ 19,280 · fork 2,682 · 2,685 stars this week · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
         },
         {
           "title": "immich-app / immich",
           "url": "https://github.com/immich-app/immich",
-          "meta": "TypeScript · ★ 124,164 · fork 8,095 · 2,295 stars this week · High performance self-hosted photo and video management solution."
+          "meta": "TypeScript · ★ 124,238 · fork 8,102 · 2,295 stars this week · High performance self-hosted photo and video management solution."
         }
       ],
       "periods": {
@@ -62,54 +62,54 @@
           "url": "https://github.com/trending?since=daily",
           "items": [
             {
-              "title": "ccch1mneyyy / dsh-Go",
-              "url": "https://github.com/ccch1mneyyy/dsh-Go",
-              "meta": "Dart · ★ 78,504 · fork 3,270 · 2,375 stars today · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+              "title": "Thysrael / Horizon",
+              "url": "https://github.com/Thysrael/Horizon",
+              "meta": "Python · ★ 19,280 · fork 2,682 · 1,295 stars today · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
             },
             {
-              "title": "google-gemini / demolab",
-              "url": "https://github.com/google-gemini/demolab",
-              "meta": "JavaScript · ★ 10,364 · fork 643 · 870 stars today · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-            },
-            {
-              "title": "alibaba / open-code-review",
-              "url": "https://github.com/alibaba/open-code-review",
-              "meta": "Go · ★ 61,391 · fork 4,753 · 469 stars today · Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: ..."
-            },
-            {
-              "title": "mlflow / mlflow",
-              "url": "https://github.com/mlflow/mlflow",
-              "meta": "Python · ★ 30,414 · fork 6,853 · 69 stars today · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
+              "title": "0x0funky / agent-sprite-forge",
+              "url": "https://github.com/0x0funky/agent-sprite-forge",
+              "meta": "Python · ★ 7,882 · fork 756 · 519 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
             },
             {
               "title": "nextlevelbuilder / ui-ux-pro-max-skill",
               "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-              "meta": "Python · ★ 172,093 · fork 17,899 · 1,962 stars today · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
+              "meta": "Python · ★ 172,689 · fork 17,931 · 1,280 stars today · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
+            },
+            {
+              "title": "google / or-tools",
+              "url": "https://github.com/google/or-tools",
+              "meta": "C++ · ★ 15,137 · fork 2,662 · 247 stars today · Google's Operations Research tools:"
             },
             {
               "title": "kalil0321 / reverse-api-engineer",
               "url": "https://github.com/kalil0321/reverse-api-engineer",
-              "meta": "Python · ★ 11,916 · fork 1,098 · 1,504 stars today · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+              "meta": "Python · ★ 12,518 · fork 1,155 · 1,377 stars today · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
             },
             {
-              "title": "Gamer92000 / echo-dot-assist",
-              "url": "https://github.com/Gamer92000/echo-dot-assist",
-              "meta": "C · ★ 3,861 · fork 349 · 281 stars today · Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke..."
+              "title": "anthropics / claude-code-action",
+              "url": "https://github.com/anthropics/claude-code-action",
+              "meta": "TypeScript · ★ 10,935 · fork 2,416 · 251 stars today"
             },
             {
-              "title": "ccch1mneyyy / dsh-TUI",
-              "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-              "meta": "TypeScript · ★ 9,750 · fork 478 · 83 stars today · DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, s..."
+              "title": "thesysdev / openui",
+              "url": "https://github.com/thesysdev/openui",
+              "meta": "TypeScript · ★ 26,598 · fork 1,742 · 910 stars today · The Open Standard for Generative UI"
             },
             {
-              "title": "sponsors / pydantic",
-              "url": "https://github.com/sponsors/pydantic",
-              "meta": "Rust · ★ 10,323 · fork 614 · 294 stars today · A secure Python sandbox, written in Rust, for code written by AI."
+              "title": "alibaba / open-code-review",
+              "url": "https://github.com/alibaba/open-code-review",
+              "meta": "Go · ★ 61,739 · fork 4,783 · 437 stars today · Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: ..."
             },
             {
-              "title": "armanlife / arman-vpn-client",
-              "url": "https://github.com/armanlife/arman-vpn-client",
-              "meta": "Go · ★ 2,627 · fork 166 · 340 stars today · Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla acc..."
+              "title": "google-gemini / demolab",
+              "url": "https://github.com/google-gemini/demolab",
+              "meta": "JavaScript · ★ 10,659 · fork 661 · 736 stars today · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+            },
+            {
+              "title": "future-agi / future-agi",
+              "url": "https://github.com/future-agi/future-agi",
+              "meta": "Python · ★ 6,326 · fork 795 · 698 stars today · Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applic..."
             }
           ]
         },
@@ -117,54 +117,54 @@
           "url": "https://github.com/trending?since=weekly",
           "items": [
             {
-              "title": "sponsors / Leonxlnx",
-              "url": "https://github.com/sponsors/Leonxlnx",
-              "meta": "TypeScript · ★ 13,196 · fork 818 · 9,306 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
+              "title": "google / GNM",
+              "url": "https://github.com/google/GNM",
+              "meta": "Python · ★ 10,107 · fork 933 · 7,767 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
             },
             {
-              "title": "deepseek-ai / 3FS",
-              "url": "https://github.com/deepseek-ai/3FS",
-              "meta": "C++ · ★ 12,832 · fork 1,345 · 2,137 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
+              "title": "sponsors / Leonxlnx",
+              "url": "https://github.com/sponsors/Leonxlnx",
+              "meta": "TypeScript · ★ 13,544 · fork 844 · 9,306 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
             },
             {
               "title": "kalil0321 / reverse-api-engineer",
               "url": "https://github.com/kalil0321/reverse-api-engineer",
-              "meta": "Python · ★ 11,916 · fork 1,098 · 4,978 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+              "meta": "Python · ★ 12,518 · fork 1,155 · 4,978 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+            },
+            {
+              "title": "deepseek-ai / 3FS",
+              "url": "https://github.com/deepseek-ai/3FS",
+              "meta": "C++ · ★ 12,869 · fork 1,347 · 2,137 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
             },
             {
               "title": "sponsors / fastrepl",
               "url": "https://github.com/sponsors/fastrepl",
-              "meta": "Rust · ★ 14,536 · fork 1,068 · 4,169 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
-            },
-            {
-              "title": "shanraisshan / claude-code-best-practice",
-              "url": "https://github.com/shanraisshan/claude-code-best-practice",
-              "meta": "HTML · ★ 75,967 · fork 7,338 · 2,788 stars this week · from vibe coding to agentic engineering - practice makes claude perfect"
+              "meta": "Rust · ★ 14,632 · fork 1,074 · 4,169 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
             },
             {
               "title": "NVIDIA / garak",
               "url": "https://github.com/NVIDIA/garak",
-              "meta": "Python · ★ 13,282 · fork 1,945 · 2,675 stars this week · the LLM vulnerability scanner"
+              "meta": "Python · ★ 13,324 · fork 1,954 · 2,675 stars this week · the LLM vulnerability scanner"
             },
             {
               "title": "HKUDS / Vibe-Trading",
               "url": "https://github.com/HKUDS/Vibe-Trading",
-              "meta": "Python · ★ 43,786 · fork 6,876 · 3,482 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
+              "meta": "Python · ★ 43,889 · fork 6,894 · 3,482 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
             },
             {
               "title": "sponsors / sickn33",
               "url": "https://github.com/sponsors/sickn33",
-              "meta": "Python · ★ 55,104 · fork 7,887 · 3,351 stars this week · 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
+              "meta": "Python · ★ 55,181 · fork 7,902 · 3,351 stars this week · 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
             },
             {
-              "title": "Ray-lea / Argus",
-              "url": "https://github.com/Ray-lea/Argus",
-              "meta": "Rust · ★ 37,753 · fork 1,232 · 11,506 stars this week · 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+              "title": "Thysrael / Horizon",
+              "url": "https://github.com/Thysrael/Horizon",
+              "meta": "Python · ★ 19,280 · fork 2,682 · 2,685 stars this week · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
             },
             {
               "title": "immich-app / immich",
               "url": "https://github.com/immich-app/immich",
-              "meta": "TypeScript · ★ 124,164 · fork 8,095 · 2,295 stars this week · High performance self-hosted photo and video management solution."
+              "meta": "TypeScript · ★ 124,238 · fork 8,102 · 2,295 stars this week · High performance self-hosted photo and video management solution."
             }
           ]
         },
@@ -174,52 +174,52 @@
             {
               "title": "BaaRai / ARTEX",
               "url": "https://github.com/BaaRai/ARTEX",
-              "meta": "Go · ★ 53,089 · fork 19,097 · 32,473 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
+              "meta": "Go · ★ 53,550 · fork 19,255 · 32,473 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
             },
             {
               "title": "sponsors / jesdga95",
               "url": "https://github.com/sponsors/jesdga95",
-              "meta": "C++ · ★ 10,082 · fork 1,745 · 7,891 stars this month · Local inference engine optimized for NVIDIA Blackwell"
+              "meta": "C++ · ★ 10,189 · fork 1,763 · 7,891 stars this month · Local inference engine optimized for NVIDIA Blackwell"
             },
             {
               "title": "p-e-w / heretic",
               "url": "https://github.com/p-e-w/heretic",
-              "meta": "Python · ★ 49,952 · fork 11,401 · 6,998 stars this month · Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, a..."
-            },
-            {
-              "title": "openai / plugins",
-              "url": "https://github.com/openai/plugins",
-              "meta": "JavaScript · ★ 13,207 · fork 1,535 · 4,910 stars this month · OpenAI Plugins"
-            },
-            {
-              "title": "stablyai / orca",
-              "url": "https://github.com/stablyai/orca",
-              "meta": "TypeScript · ★ 214,037 · fork 13,942 · 76,589 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
+              "meta": "Python · ★ 49,988 · fork 11,418 · 6,998 stars this month · Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, a..."
             },
             {
               "title": "sponsors / langbot-app",
               "url": "https://github.com/sponsors/langbot-app",
-              "meta": "Python · ★ 27,187 · fork 2,564 · 7,999 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
+              "meta": "Python · ★ 27,264 · fork 2,571 · 7,999 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
             },
             {
-              "title": "MengTo / Skills",
-              "url": "https://github.com/MengTo/Skills",
-              "meta": "HTML · ★ 14,087 · fork 1,462 · 5,758 stars this month · Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. ..."
+              "title": "openai / plugins",
+              "url": "https://github.com/openai/plugins",
+              "meta": "JavaScript · ★ 13,237 · fork 1,537 · 4,910 stars this month · OpenAI Plugins"
+            },
+            {
+              "title": "stablyai / orca",
+              "url": "https://github.com/stablyai/orca",
+              "meta": "TypeScript · ★ 215,007 · fork 14,004 · 76,589 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
             },
             {
               "title": "sponsors / VoltAgent",
               "url": "https://github.com/sponsors/VoltAgent",
-              "meta": "★ 146,458 · fork 15,628 · 17,655 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
+              "meta": "★ 146,677 · fork 15,641 · 17,655 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
             },
             {
               "title": "google-gemini / gemini-skills",
               "url": "https://github.com/google-gemini/gemini-skills",
-              "meta": "Python · ★ 8,247 · fork 813 · 3,447 stars this month · Skills for the Gemini API, SDK and model/agent interactions"
+              "meta": "Python · ★ 8,286 · fork 816 · 3,447 stars this month · Skills for the Gemini API, SDK and model/agent interactions"
             },
             {
               "title": "sponsors / mksglu",
               "url": "https://github.com/sponsors/mksglu",
-              "meta": "JavaScript · ★ 44,544 · fork 2,930 · 10,252 stars this month · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and ..."
+              "meta": "JavaScript · ★ 44,647 · fork 2,942 · 10,252 stars this month · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and ..."
+            },
+            {
+              "title": "MengTo / Skills",
+              "url": "https://github.com/MengTo/Skills",
+              "meta": "HTML · ★ 14,152 · fork 1,467 · 5,758 stars this month · Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. ..."
             }
           ]
         }
@@ -231,54 +231,54 @@
       "url": "https://upstar.dev/",
       "items": [
         {
-          "title": "NVIDIA / NOCA",
-          "url": "https://github.com/NVIDIA/NOCA",
-          "meta": "Python · ★ 13.1k · +12,570 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
-        },
-        {
           "title": "yetone / alma",
           "url": "https://github.com/yetone/alma",
-          "meta": "Go · ★ 5.4k · +5,372 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-        },
-        {
-          "title": "21ar / open-ui",
-          "url": "https://github.com/21ar/open-ui",
-          "meta": "Python · ★ 4.7k · +4,742 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
-        },
-        {
-          "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
-          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-          "meta": "C++ · ★ 3.8k · +3,772 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
-        },
-        {
-          "title": "cloudspannerecosystem / spannercg",
-          "url": "https://github.com/cloudspannerecosystem/spannercg",
-          "meta": "TypeScript · ★ 3.8k · +3,729 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
+          "meta": "Go · ★ 6k · +6,032 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
         },
         {
           "title": "fursonek / smooth",
           "url": "https://github.com/fursonek/smooth",
-          "meta": "Rust · ★ 3.5k · +3,534 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+          "meta": "Rust · ★ 5.4k · +5,398 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
         },
         {
-          "title": "stencil-hq / tern",
-          "url": "https://github.com/stencil-hq/tern",
-          "meta": "Rust · ★ 3.3k · +3,239 periode ini · #1 in Terminal · ⌥ Terminal with the workspace wired in. Built by Stencil Labs."
+          "title": "21ar / open-ui",
+          "url": "https://github.com/21ar/open-ui",
+          "meta": "Python · ★ 4.9k · +4,887 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+        },
+        {
+          "title": "NVIDIA / NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "meta": "Python · ★ 13.3k · +12,345 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
+        },
+        {
+          "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "meta": "C++ · ★ 3.9k · +3,821 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
+        },
+        {
+          "title": "cloudspannerecosystem / spannercg",
+          "url": "https://github.com/cloudspannerecosystem/spannercg",
+          "meta": "TypeScript · ★ 3.8k · +3,752 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
         },
         {
           "title": "PycKamil / skyfall",
           "url": "https://github.com/PycKamil/skyfall",
-          "meta": "Swift · ★ 3k · +2,967 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
+          "meta": "Swift · ★ 3k · +3,038 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
         },
         {
-          "title": "RitOnchain / opentick",
-          "url": "https://github.com/RitOnchain/opentick",
-          "meta": "HTML · ★ 1.7k · +1,558 periode ini · Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Ra..."
+          "title": "localtonet / elio",
+          "url": "https://github.com/localtonet/elio",
+          "meta": "C# · ★ 2.7k · +2,589 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
         },
         {
           "title": "dream-num / openworkspace",
           "url": "https://github.com/dream-num/openworkspace",
-          "meta": "TypeScript · ★ 1.3k · +1,261 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+          "meta": "TypeScript · ★ 1.3k · +1,291 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+        },
+        {
+          "title": "pepedd864 / open-remote",
+          "url": "https://github.com/pepedd864/open-remote",
+          "meta": "Dart · ★ 1.3k · +1,281 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
         }
       ],
       "periods": {
@@ -288,52 +288,52 @@
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 5.5k · +5,459 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-            },
-            {
-              "title": "NVIDIA / NOCA",
-              "url": "https://github.com/NVIDIA/NOCA",
-              "meta": "Python · ★ 13.1k · +12,548 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
-            },
-            {
-              "title": "21ar / open-ui",
-              "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 4.8k · +4,753 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
-            },
-            {
-              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
-              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-              "meta": "C++ · ★ 3.8k · +3,772 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
-            },
-            {
-              "title": "cloudspannerecosystem / spannercg",
-              "url": "https://github.com/cloudspannerecosystem/spannercg",
-              "meta": "TypeScript · ★ 3.8k · +3,731 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
+              "meta": "Go · ★ 6k · +6,032 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 3.7k · +3,705 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 5.4k · +5,398 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
-              "title": "stencil-hq / tern",
-              "url": "https://github.com/stencil-hq/tern",
-              "meta": "Rust · ★ 3.3k · +3,226 periode ini · #1 in Terminal · ⌥ Terminal with the workspace wired in. Built by Stencil Labs."
+              "title": "21ar / open-ui",
+              "url": "https://github.com/21ar/open-ui",
+              "meta": "Python · ★ 4.9k · +4,887 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+            },
+            {
+              "title": "NVIDIA / NOCA",
+              "url": "https://github.com/NVIDIA/NOCA",
+              "meta": "Python · ★ 13.3k · +12,345 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
+            },
+            {
+              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
+              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+              "meta": "C++ · ★ 3.9k · +3,821 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
+            },
+            {
+              "title": "cloudspannerecosystem / spannercg",
+              "url": "https://github.com/cloudspannerecosystem/spannercg",
+              "meta": "TypeScript · ★ 3.8k · +3,752 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3k · +2,972 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
+              "meta": "Swift · ★ 3k · +3,038 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
-              "title": "RitOnchain / opentick",
-              "url": "https://github.com/RitOnchain/opentick",
-              "meta": "HTML · ★ 1.7k · +1,543 periode ini · Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Ra..."
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,589 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.3k · +1,262 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.3k · +1,291 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+            },
+            {
+              "title": "pepedd864 / open-remote",
+              "url": "https://github.com/pepedd864/open-remote",
+              "meta": "Dart · ★ 1.3k · +1,281 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         },
@@ -341,54 +341,54 @@
           "url": "https://upstar.dev/",
           "items": [
             {
-              "title": "NVIDIA / NOCA",
-              "url": "https://github.com/NVIDIA/NOCA",
-              "meta": "Python · ★ 13.1k · +12,570 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
-            },
-            {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 5.4k · +5,372 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-            },
-            {
-              "title": "21ar / open-ui",
-              "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 4.7k · +4,742 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
-            },
-            {
-              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
-              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-              "meta": "C++ · ★ 3.8k · +3,772 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
-            },
-            {
-              "title": "cloudspannerecosystem / spannercg",
-              "url": "https://github.com/cloudspannerecosystem/spannercg",
-              "meta": "TypeScript · ★ 3.8k · +3,729 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
+              "meta": "Go · ★ 6k · +6,032 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 3.5k · +3,534 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 5.4k · +5,398 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
-              "title": "stencil-hq / tern",
-              "url": "https://github.com/stencil-hq/tern",
-              "meta": "Rust · ★ 3.3k · +3,239 periode ini · #1 in Terminal · ⌥ Terminal with the workspace wired in. Built by Stencil Labs."
+              "title": "21ar / open-ui",
+              "url": "https://github.com/21ar/open-ui",
+              "meta": "Python · ★ 4.9k · +4,887 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+            },
+            {
+              "title": "NVIDIA / NOCA",
+              "url": "https://github.com/NVIDIA/NOCA",
+              "meta": "Python · ★ 13.3k · +12,345 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
+            },
+            {
+              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
+              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+              "meta": "C++ · ★ 3.9k · +3,821 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
+            },
+            {
+              "title": "cloudspannerecosystem / spannercg",
+              "url": "https://github.com/cloudspannerecosystem/spannercg",
+              "meta": "TypeScript · ★ 3.8k · +3,752 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3k · +2,967 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
+              "meta": "Swift · ★ 3k · +3,038 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
-              "title": "RitOnchain / opentick",
-              "url": "https://github.com/RitOnchain/opentick",
-              "meta": "HTML · ★ 1.7k · +1,558 periode ini · Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Ra..."
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,589 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.3k · +1,261 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.3k · +1,291 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+            },
+            {
+              "title": "pepedd864 / open-remote",
+              "url": "https://github.com/pepedd864/open-remote",
+              "meta": "Dart · ★ 1.3k · +1,281 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         },
@@ -398,52 +398,52 @@
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 5.5k · +5,459 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-            },
-            {
-              "title": "NVIDIA / NOCA",
-              "url": "https://github.com/NVIDIA/NOCA",
-              "meta": "Python · ★ 13.1k · +12,548 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
-            },
-            {
-              "title": "21ar / open-ui",
-              "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 4.8k · +4,753 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
-            },
-            {
-              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
-              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-              "meta": "C++ · ★ 3.8k · +3,772 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
-            },
-            {
-              "title": "cloudspannerecosystem / spannercg",
-              "url": "https://github.com/cloudspannerecosystem/spannercg",
-              "meta": "TypeScript · ★ 3.8k · +3,731 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
+              "meta": "Go · ★ 6k · +6,032 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 3.7k · +3,705 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 5.4k · +5,398 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
-              "title": "stencil-hq / tern",
-              "url": "https://github.com/stencil-hq/tern",
-              "meta": "Rust · ★ 3.3k · +3,226 periode ini · #1 in Terminal · ⌥ Terminal with the workspace wired in. Built by Stencil Labs."
+              "title": "21ar / open-ui",
+              "url": "https://github.com/21ar/open-ui",
+              "meta": "Python · ★ 4.9k · +4,887 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+            },
+            {
+              "title": "NVIDIA / NOCA",
+              "url": "https://github.com/NVIDIA/NOCA",
+              "meta": "Python · ★ 13.3k · +12,345 periode ini · #1 in AI agents · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, a..."
+            },
+            {
+              "title": "GuangYiDing / OPPO-Pad-Mini-macOS-Release",
+              "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+              "meta": "C++ · ★ 3.9k · +3,821 periode ini · #1 in C &amp; C++ · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grad..."
+            },
+            {
+              "title": "cloudspannerecosystem / spannercg",
+              "url": "https://github.com/cloudspannerecosystem/spannercg",
+              "meta": "TypeScript · ★ 3.8k · +3,752 periode ini · #2 in Coding agents · Spanner Code Graph empowers coding agents with enterprise codebase context."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3k · +2,972 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
+              "meta": "Swift · ★ 3k · +3,038 periode ini · #1 in macOS · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
-              "title": "RitOnchain / opentick",
-              "url": "https://github.com/RitOnchain/opentick",
-              "meta": "HTML · ★ 1.7k · +1,543 periode ini · Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Ra..."
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,589 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.3k · +1,262 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.3k · +1,291 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+            },
+            {
+              "title": "pepedd864 / open-remote",
+              "url": "https://github.com/pepedd864/open-remote",
+              "meta": "Dart · ★ 1.3k · +1,281 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         }
@@ -480,14 +480,14 @@
           "url": "https://trendshift.io/",
           "items": [
             {
-              "title": "maximhq / bifrost",
-              "url": "https://github.com/maximhq/bifrost",
-              "meta": "Bifrost"
-            },
-            {
               "title": "GetBusbar / busbar",
               "url": "https://github.com/GetBusbar/busbar",
-              "meta": "Bifrost"
+              "meta": "Busbar"
+            },
+            {
+              "title": "maximhq / bifrost",
+              "url": "https://github.com/maximhq/bifrost",
+              "meta": "Busbar"
             },
             {
               "title": "liweiyi88 / onedump",
@@ -530,14 +530,14 @@
           "url": "https://trendshift.io/monthly",
           "items": [
             {
-              "title": "GetBusbar / busbar",
-              "url": "https://github.com/GetBusbar/busbar",
-              "meta": "Busbar"
-            },
-            {
               "title": "maximhq / bifrost",
               "url": "https://github.com/maximhq/bifrost",
-              "meta": "Busbar"
+              "meta": "Bifrost"
+            },
+            {
+              "title": "GetBusbar / busbar",
+              "url": "https://github.com/GetBusbar/busbar",
+              "meta": "Bifrost"
             },
             {
               "title": "liweiyi88 / onedump",
@@ -671,54 +671,34 @@
       "url": "https://gitgem.dev/",
       "items": [
         {
-          "title": "skills",
+          "title": "linkedin-skills — 12 Claude skills for human-sounding LinkedIn posts",
+          "url": "https://t.me/gitgemdev/359",
+          "meta": "Proyek pilihan GitGem"
+        },
+        {
+          "title": "skills — rules for coding agents that strip AI slop from user interfaces",
           "url": "https://t.me/gitgemdev/356",
-          "meta": "rules for coding agents that strip AI slop from user interfaces"
+          "meta": "Proyek pilihan GitGem"
         },
         {
-          "title": "Bloodshot",
-          "url": "https://t.me/gitgemdev/355",
-          "meta": "a film studio in code: 3D, path tracing, compositing, editing and sound"
-        },
-        {
-          "title": "Kiri",
+          "title": "Kiri — a native macOS text editor for quick edits, huge logs and files over SSH",
           "url": "https://t.me/gitgemdev/354",
-          "meta": "a native macOS text editor for quick edits, huge logs and files over SSH"
+          "meta": "Proyek pilihan GitGem"
         },
         {
-          "title": "GitX",
-          "url": "https://t.me/gitgemdev/353",
-          "meta": "a native macOS Git client with changelists, worktrees and AI commit messages"
-        },
-        {
-          "title": "Kanz",
+          "title": "Kanz — a cash-on-delivery storefront in French and Arabic for Algerian shops",
           "url": "https://t.me/gitgemdev/352",
-          "meta": "a cash-on-delivery storefront in French and Arabic for Algerian shops"
+          "meta": "Proyek pilihan GitGem"
         },
         {
-          "title": "Agent Supervisor",
-          "url": "https://t.me/gitgemdev/351",
-          "meta": "a local dashboard for watching and steering Claude Code sessions"
-        },
-        {
-          "title": "DSH Go",
-          "url": "https://t.me/gitgemdev/350",
-          "meta": "one app for DeepSeek Harness and other coding agents on phones and computers"
-        },
-        {
-          "title": "Better Auth",
+          "title": "Better Auth — framework-agnostic authentication and authorization for TypeScript",
           "url": "https://t.me/gitgemdev/349",
-          "meta": "framework-agnostic authentication and authorization for TypeScript"
+          "meta": "Proyek pilihan GitGem"
         },
         {
-          "title": "Awakening of Mono",
-          "url": "https://t.me/gitgemdev/348",
-          "meta": "a native Windows, Linux and Android port of Shadow of the Colossus"
-        },
-        {
-          "title": "Agent HUD",
-          "url": "https://t.me/gitgemdev/347",
-          "meta": "quotas, sessions and approvals for Claude Code, Codex and 25 more agents"
+          "title": "Monty — a secure Python sandbox written in Rust for running AI-generated code",
+          "url": "https://t.me/gitgemdev/345",
+          "meta": "Proyek pilihan GitGem"
         }
       ]
     },
@@ -727,54 +707,54 @@
       "url": "https://www.star-history.com/blog",
       "items": [
         {
-          "title": "Star History in 2026: A Year in Review",
+          "title": "How to Use",
+          "url": "https://www.star-history.com/blog/how-to-use-github-star-history",
+          "meta": "star-history.com"
+        },
+        {
+          "title": "Star History in 2026: A Year in ReviewDec 23, 2026",
           "url": "https://www.star-history.com/blog/star-history-2026",
-          "meta": "Dec 23, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly December 2026 | The Year in AI Code Review",
+          "title": "Star History Monthly December 2026 | The Year in AI Code ReviewDec 16, 2026",
           "url": "https://www.star-history.com/blog/ai-code-review-2026",
-          "meta": "Dec 16, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly November 2026 | Memory",
+          "title": "Star History Monthly November 2026 | MemoryNov 30, 2026",
           "url": "https://www.star-history.com/blog/memory",
-          "meta": "Nov 30, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly October 2026 | Execution",
+          "title": "Star History Monthly October 2026 | ExecutionOct 31, 2026",
           "url": "https://www.star-history.com/blog/execution",
-          "meta": "Oct 31, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly September 2026 | Output",
+          "title": "Star History Monthly September 2026 | OutputSep 30, 2026",
           "url": "https://www.star-history.com/blog/output",
-          "meta": "Sep 30, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "The New GitHub Star History API",
+          "title": "The New GitHub Star History APISep 5, 2026",
           "url": "https://www.star-history.com/blog/new-github-star-history-api",
-          "meta": "Sep 5, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "DeepSeek Harness Beats OpenClaw as the Fastest Repo to 200K Stars",
+          "title": "DeepSeek Harness Beats OpenClaw as the Fastest Repo to 200K StarsSep 2, 2026",
           "url": "https://www.star-history.com/blog/deepseek-harness-beats-openclaw-fastest-200k-stars",
-          "meta": "Sep 2, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly August 2026 | Harness",
+          "title": "Star History Monthly August 2026 | HarnessAug 31, 2026",
           "url": "https://www.star-history.com/blog/harness",
-          "meta": "Aug 31, 2026"
+          "meta": "star-history.com"
         },
         {
-          "title": "Star History Monthly July 2026 | Building Blocks",
+          "title": "Star History Monthly July 2026 | Building BlocksJul 31, 2026",
           "url": "https://www.star-history.com/blog/building-blocks",
-          "meta": "Jul 31, 2026"
-        },
-        {
-          "title": "GitHub Has Restricted Access to Star Data",
-          "url": "https://www.star-history.com/blog/github-stargazer-api-restriction",
-          "meta": "Jul 6, 2026"
+          "meta": "star-history.com"
         }
       ]
     },
@@ -839,38 +819,18 @@
       "url": "https://startupbase.io/",
       "items": [
         {
-          "title": "Walkthrough",
-          "url": "https://startupbase.io/products/walkthrough",
+          "title": "Koreapayout",
+          "url": "https://startupbase.io/products/koreapayout",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Boothlyo",
-          "url": "https://startupbase.io/products/boothlyo",
+          "title": "Instance",
+          "url": "https://startupbase.io/products/instance",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Meetingminutes",
-          "url": "https://startupbase.io/products/meetingminutes",
-          "meta": "Produk di StartupBase"
-        },
-        {
-          "title": "Acquirebase",
-          "url": "https://startupbase.io/products/acquirebase",
-          "meta": "Produk di StartupBase"
-        },
-        {
-          "title": "Mem0",
-          "url": "https://startupbase.io/products/mem0",
-          "meta": "Produk di StartupBase"
-        },
-        {
-          "title": "Easysignaturemaker",
-          "url": "https://startupbase.io/products/easysignaturemaker",
-          "meta": "Produk di StartupBase"
-        },
-        {
-          "title": "Tbf Scrapbook",
-          "url": "https://startupbase.io/products/tbf-scrapbook",
+          "title": "Faculty Atlas",
+          "url": "https://startupbase.io/products/faculty-atlas",
           "meta": "Produk di StartupBase"
         },
         {
@@ -879,13 +839,33 @@
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Pigeon",
-          "url": "https://startupbase.io/products/pigeon",
+          "title": "Clementine",
+          "url": "https://startupbase.io/products/clementine",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "49agents Ide 3",
-          "url": "https://startupbase.io/products/49agents-ide-3",
+          "title": "How To Segment And Target Buyer Personas",
+          "url": "https://startupbase.io/products/how-to-segment-and-target-buyer-personas",
+          "meta": "Produk di StartupBase"
+        },
+        {
+          "title": "Reimorph 2",
+          "url": "https://startupbase.io/products/reimorph-2",
+          "meta": "Produk di StartupBase"
+        },
+        {
+          "title": "Acquirebase",
+          "url": "https://startupbase.io/products/acquirebase",
+          "meta": "Produk di StartupBase"
+        },
+        {
+          "title": "Anilume Io",
+          "url": "https://startupbase.io/products/anilume-io",
+          "meta": "Produk di StartupBase"
+        },
+        {
+          "title": "Propelio",
+          "url": "https://startupbase.io/products/propelio",
           "meta": "Produk di StartupBase"
         }
       ]
@@ -900,13 +880,13 @@
           "meta": "saascity.io"
         },
         {
-          "title": "YouTubeTranscript.net",
-          "url": "https://saascity.io/live/youtubetranscriptnet",
+          "title": "EasySignatureMaker",
+          "url": "https://saascity.io/live/easysignaturemaker",
           "meta": "saascity.io"
         },
         {
-          "title": "EasySignatureMaker",
-          "url": "https://saascity.io/live/easysignaturemaker",
+          "title": "YouTubeTranscript.net",
+          "url": "https://saascity.io/live/youtubetranscriptnet",
           "meta": "saascity.io"
         },
         {
@@ -915,7 +895,7 @@
           "meta": "saascity.io"
         },
         {
-          "title": "Raileon Business Checkup",
+          "title": "Raileon Business CheckupScore your Google profile, website and email safety vs 3 nearby competitors",
           "url": "https://raileon.com/tools/business-checkup?ref=saascity.io",
           "meta": "saascity.io"
         },
@@ -956,8 +936,33 @@
           "meta": "Startup early-stage di BetaList"
         },
         {
-          "title": "Terrapin",
-          "url": "https://betalist.com/startups/tryterrapin",
+          "title": "Aria",
+          "url": "https://betalist.com/startups/aria",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Hyragic",
+          "url": "https://betalist.com/startups/hyragic",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Modelflare",
+          "url": "https://betalist.com/startups/modelflare",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "AI Visibility Checker",
+          "url": "https://betalist.com/startups/ai-visibility-checker",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Fashion Diffusion",
+          "url": "https://betalist.com/startups/fashion-diffusion",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Redraft Reaper",
+          "url": "https://betalist.com/startups/redraft-reaper",
           "meta": "Startup early-stage di BetaList"
         },
         {
@@ -973,31 +978,6 @@
         {
           "title": "Konvextra",
           "url": "https://betalist.com/startups/konvextra",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Outshot",
-          "url": "https://betalist.com/startups/outshot",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Commune",
-          "url": "https://betalist.com/startups/commune-2",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Tarca",
-          "url": "https://betalist.com/startups/tarca",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "FN2",
-          "url": "https://betalist.com/startups/fn2",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "AndromedaTrade",
-          "url": "https://betalist.com/startups/andromedatrade",
           "meta": "Startup early-stage di BetaList"
         }
       ]
