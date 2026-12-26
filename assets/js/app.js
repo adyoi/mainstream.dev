@@ -4931,9 +4931,9 @@
     starhistory: {
       key: 'starhistory',
       name: 'Star History',
-      url: 'https://www.star-history.com/',
-      sub: 'star-history.com',
-      desc: 'Proyek dengan pertumbuhan bintang menarik (weekly ranking Star History).',
+      url: 'https://www.star-history.com/blog',
+      sub: 'star-history.com/blog',
+      desc: 'Update dan sorotan proyek dari blog Star History.',
       icon: 'star',
       parser: parseStarHistory
     },
@@ -5981,8 +5981,8 @@
   const feedControllers = {};
 
   function snapshotUpdatedText(period) {
-    const base = 'Snapshot kurasi' + (getFallbackSnapshotDate() ? ' ? ' + getFallbackSnapshotDate() : '');
-    return period ? base + ' ? ' + period : base;
+    const base = 'Snapshot kurasi' + (getFallbackSnapshotDate() ? ' \u00b7 ' + getFallbackSnapshotDate() : '');
+    return period ? base + ' \u00b7 ' + period : base;
   }
 
   function readSessionCache(cacheKey) {
@@ -6062,6 +6062,22 @@
       }
     }
 
+    // Default: tampilkan snapshot (auto) langsung ? cepat & andal (live fetch sering diblokir CORS).
+    if (!force) {
+      const fb = getFallbackItems(feedKey, feed);
+      if (activeFeed === feedKey) {
+        if (fb.items.length) {
+          renderFeedItems(fb.items);
+          setFeedStatus('fallback', fb.source === 'remote' ? 'Snapshot (auto)' : 'Snapshot');
+          setFeedUpdated(snapshotUpdatedText(getFeedPeriod(feed)));
+        } else {
+          // tidak ada snapshot: coba live fetch
+        }
+      }
+      if (fb.items.length) return;
+    }
+
+    // Force refresh / tidak ada snapshot: coba live fetch (best effort).
     if (activeFeed === feedKey) {
       setFeedStatus('loading', 'Memuat');
       renderFeedLoading();
@@ -6069,6 +6085,7 @@
     }
 
     try {
+      if (force) await loadRemoteTrends();
       const targetUrl = getFeedUrl(feed);
       const responses = await fetchFeedText(targetUrl, controller.signal);
       if (token !== loadTokens[feedKey]) return;

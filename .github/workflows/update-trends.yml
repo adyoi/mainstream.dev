@@ -31,6 +31,12 @@ jobs:
       - name: Fetch trends
         run: node scripts/fetch-trends.mjs
 
+      - name: Validate snapshot
+        run: |
+          node scripts/validate.js
+          node -e "const d=require('./assets/data/trends.json'); const n=Object.values(d.sources||{}).filter(s=>Array.isArray(s.items)&&s.items.length).length; if(n<5){console.error('Too few sources with items:',n); process.exit(1);} console.log('sources with items:',n);"
+
+
       - name: Commit and push if changed
         shell: bash
         run: |
