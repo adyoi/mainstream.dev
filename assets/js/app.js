@@ -51,6 +51,7 @@
     dashboards: 'Template Dashboard/Admin Panel adalah kumpulan UI template siap pakai untuk membangun backoffice, admin panel, analytics dashboard, atau internal tools. Biasanya sudah menyediakan layout, komponen tabel/form/chart, autentikasi dasar, dan pola navigasi. Menggunakan template dashboard bisa mempercepat MVP dan development internal product secara signifikan, sambil tetap memberi ruang kustomisasi desain serta integrasi ke API/backend yang dipakai.'
   };
   const FALLBACK_TRENDS = DATA.FALLBACK_TRENDS || {};
+  const FALLBACK_SNAPSHOT_DATE = DATA.FALLBACK_SNAPSHOT_DATE || '';
 
   // --------------------------------------------------
   // STATE
@@ -138,11 +139,7 @@
   const sortSelect = document.getElementById('sortSelect');
   const officialOnlyToggle = document.getElementById('officialOnlyToggle');
   const resetFiltersBtn = document.getElementById('resetFiltersBtn');
-  const jumpSearchBtn = document.getElementById('jumpSearchBtn');
-  const jumpExportBtn = document.getElementById('jumpExportBtn');
-  const statsPillText = document.getElementById('statsPillText');
   const emptyState = document.getElementById('emptyState');
-  const clockText = document.getElementById('clockText');
   const refreshBtn = document.getElementById('refreshTrendsBtn');
   const viewGridBtn = document.getElementById('viewGridBtn');
   const viewTableBtn = document.getElementById('viewTableBtn');
@@ -4454,18 +4451,6 @@
 
 
   // --------------------------------------------------
-  // CLOCK
-  // --------------------------------------------------
-  function startClock() {
-    if (!clockText) return;
-    function tick() {
-      clockText.textContent = formatTime(new Date());
-    }
-    tick();
-    setInterval(tick, 1000);
-  }
-
-  // --------------------------------------------------
   // RENDER LISTING
   // --------------------------------------------------
   function getCategoryItems(lang, category) {
@@ -4809,9 +4794,6 @@
         searchInput?.focus();
       });
     }
-    if (jumpSearchBtn) jumpSearchBtn.addEventListener('click', () => { searchInput?.focus(); searchInput?.scrollIntoView({behavior:'smooth', block:'center'}); });
-    if (jumpExportBtn) jumpExportBtn.addEventListener('click', () => { exportBtn?.click(); });
-
     document.addEventListener('keydown', (e) => {
       if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
         const tag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
@@ -4851,6 +4833,13 @@
     return map[p];
   }
 
+  function getGithubApiUrl(period) {
+    const p = ['daily', 'weekly', 'monthly'].includes(period || githubPeriod) ? (period || githubPeriod) : 'daily';
+    const days = { daily: 2, weekly: 7, monthly: 30 };
+    const since = new Date(Date.now() - days[p] * 86400000).toISOString().slice(0, 10);
+    return 'https://api.github.com/search/repositories?q=' + encodeURIComponent('created:>' + since) + '&sort=stars&order=desc&per_page=8';
+  }
+
   function getTrendshiftUrl(period) {
     const p = period || trendshiftPeriod || 'daily';
     const map = {
@@ -4879,6 +4868,29 @@
       get period() { return githubPeriod; },
       setPeriod(p) { githubPeriod = p; },
       parser: parseGitHubTrending
+    },
+    githubapi: {
+      key: 'githubapi',
+      name: 'GitHub API',
+      get url() { return getGithubApiUrl(githubPeriod); },
+      get sub() { return 'api.github.com/search · ' + githubPeriod; },
+      desc: 'Repository baru dengan pertumbuhan star tercepat via GitHub Search API (CORS langsung).',
+      icon: 'api',
+      nativeCors: true,
+      periods: ['daily', 'weekly', 'monthly'],
+      get period() { return githubPeriod; },
+      setPeriod(p) { githubPeriod = p; },
+      parser: parseGitHubApi
+    },
+    hackernews: {
+      key: 'hackernews',
+      name: 'Hacker News',
+      url: 'https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=8',
+      sub: 'hn.algolia.com · front page',
+      desc: 'Cerita & diskusi teratas di Hacker News melalui Algolia API (CORS langsung).',
+      icon: 'hn',
+      nativeCors: true,
+      parser: parseHackerNewsApi
     },
     producthunt: {
       key: 'producthunt',
@@ -5063,12 +5075,20 @@
       hello: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 8h10M7 12h6M7 16h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3.5" y="4.5" width="17" height="15" rx="3" stroke="currentColor" stroke-width="1.5"/></svg>',
       open: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
       gem: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3l6 5-6 13L6 8l6-5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M6 8h12" stroke="currentColor" stroke-width="1.5"/></svg>',
-      rank: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 19V9M12 19V5M19 19v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+      rank: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 19V9M12 19V5M19 19v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+      api: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      hn: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 5h16M6 5l2.5 10L12 10l3.5 5L18 5M12 15v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     };
     return icons[icon] || icons.open;
   }
   function iconClassForFeed(key) {
-    const map = { github: 'trend-source-icon-gh', producthunt: 'trend-source-icon-ph', trendshift: 'trend-source-icon-ts' };
+    const map = {
+      github: 'trend-source-icon-gh',
+      producthunt: 'trend-source-icon-ph',
+      trendshift: 'trend-source-icon-ts',
+      githubapi: 'trend-source-icon-api',
+      hackernews: 'trend-source-icon-hn'
+    };
     return map[key] || 'trend-source-icon-generic';
   }
 
@@ -5093,6 +5113,8 @@
       const on = btn.dataset.feed === activeFeed;
       btn.classList.toggle('active', on);
       btn.setAttribute('aria-pressed', String(on));
+      btn.setAttribute('aria-selected', String(on));
+      btn.setAttribute('tabindex', on ? '0' : '-1');
     });
 
     const periodWrap = document.getElementById('feedPeriodTabs');
@@ -5153,13 +5175,16 @@
   }
 
   function attemptText(url, via, timeoutMs, parentSignal) {
-    return fetchTextOnce(url, { method: 'GET', mode: 'cors' }, timeoutMs, parentSignal)
-      .then((text) => ({ text, via }));
+    return fetchTextOnce(url, {
+      method: 'GET',
+      mode: 'cors',
+      headers: { 'Accept': 'application/json, text/html, application/xhtml+xml, */*;q=0.8' }
+    }, timeoutMs, parentSignal).then((text) => ({ text, via }));
   }
 
-  function fetchFeedText(targetUrl, parentSignal) {
-    // Jalankan direct + proxy secara paralel. Selesai segera setelah ada hasil
-    // pertama (dengan jeda singkat untuk mengumpulkan alternatif), batalkan sisanya.
+  function fetchFeedText(targetUrl, parentSignal, nativeCors) {
+    // Sumber CORS-native cukup diambil langsung; sisanya jalankan direct + proxy
+    // secara paralel. Selesai segera setelah ada hasil pertama, batalkan sisanya.
     const controller = new AbortController();
     const onParentAbort = () => controller.abort();
     if (parentSignal) {
@@ -5167,13 +5192,15 @@
       else parentSignal.addEventListener('abort', onParentAbort, { once: true });
     }
     const signals = parentSignal ? [parentSignal, controller.signal] : [controller.signal];
-    const attempts = [
-      attemptText(targetUrl, 'direct', 6000, signals),
-      ...PROXY_BUILDERS.map((build) => {
-        const item = build(targetUrl);
-        return attemptText(item.url, item.via, 6500, signals);
-      })
-    ];
+    const attempts = nativeCors
+      ? [attemptText(targetUrl, 'direct', 8000, signals)]
+      : [
+          attemptText(targetUrl, 'direct', 6000, signals),
+          ...PROXY_BUILDERS.map((build) => {
+            const item = build(targetUrl);
+            return attemptText(item.url, item.via, 6500, signals);
+          })
+        ];
 
     return new Promise((resolve, reject) => {
       const results = [];
@@ -5206,6 +5233,44 @@
 
       if (parentSignal && parentSignal.aborted) finish();
     });
+  }
+
+  function parseGitHubApi(text) {
+    const items = [];
+    try {
+      const data = JSON.parse(String(text || ''));
+      (data.items || []).slice(0, 8).forEach((repo) => {
+        const title = cleanText(repo.full_name || '').replace(/\s*\/\s*/g, ' / ');
+        const url = cleanText(repo.html_url || '');
+        if (!title || !/^https?:\/\//i.test(url)) return;
+        const parts = [];
+        if (repo.language) parts.push(repo.language);
+        if (typeof repo.stargazers_count === 'number') parts.push('★ ' + repo.stargazers_count.toLocaleString('id-ID'));
+        if (repo.description) parts.push(String(repo.description).slice(0, 90));
+        items.push({ title, url, meta: parts.join(' · ') || 'Repository populer di GitHub' });
+      });
+    } catch (_) {}
+    return items;
+  }
+
+  function parseHackerNewsApi(text) {
+    const items = [];
+    try {
+      const data = JSON.parse(String(text || ''));
+      (data.hits || []).slice(0, 8).forEach((hit) => {
+        const title = cleanText(hit.title || hit.story_title || '');
+        const url = cleanText(hit.url || hit.story_url || '') || (hit.objectID ? 'https://news.ycombinator.com/item?id=' + encodeURIComponent(hit.objectID) : '');
+        if (!title || !/^https?:\/\//i.test(url)) return;
+        const parts = [];
+        if (typeof hit.points === 'number') parts.push('▲ ' + hit.points + ' poin');
+        if (typeof hit.num_comments === 'number') parts.push(hit.num_comments + ' komentar');
+        if (hit.created_at) {
+          try { parts.push(new Date(hit.created_at).toLocaleDateString('id-ID', { day: '2-digit', month: 'short' })); } catch (_) {}
+        }
+        items.push({ title, url, meta: parts.join(' · ') || 'Hacker News front page' });
+      });
+    } catch (_) {}
+    return items;
   }
 
   function parseGitHubTrending(html) {
@@ -5938,6 +6003,7 @@
     };
 
     run(() => (feed.parser || ((h)=>parseGenericLinks(h, baseUrl)))(text), 'parser');
+    if (feed.nativeCors) return tryList.length ? tryList[0].arr.slice(0, 10) : [];
     // If specific parser failed, try generic HTML heuristics
     if (feed.parser && feed.parser !== parseGenericLinks) run(() => parseGenericLinks(text, baseUrl), 'generic');
     // Embedded JSON (Next.js/Nuxt/JSON-LD/raw repo blobs)
@@ -5956,6 +6022,11 @@
   }
   const FEED_CACHE_TTL = 10 * 60 * 1000;
   const feedControllers = {};
+
+  function snapshotUpdatedText(period) {
+    const base = 'Snapshot kurasi' + (FALLBACK_SNAPSHOT_DATE ? ' · ' + FALLBACK_SNAPSHOT_DATE : '');
+    return period ? base + ' · ' + period : base;
+  }
 
   function readSessionCache(cacheKey) {
     try {
@@ -6012,7 +6083,7 @@
       const cached = feedCache[cacheKey];
       renderFeedItems(cached.items);
       setFeedStatus(cached.status, cached.label);
-      setFeedUpdated(cached.status === 'ok' ? cached.updatedAt : 'Snapshot lokal');
+      setFeedUpdated(cached.status === 'ok' ? cached.updatedAt : snapshotUpdatedText(getFeedPeriod(feed)));
       return;
     }
     if (!force && activeFeed === feedKey) {
@@ -6040,9 +6111,19 @@
       setFeedUpdated(null);
     }
 
+    // Tampilkan snapshot lebih dulu bila live belum selesai dalam 1,2 detik.
+    const previewItems = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
+    const previewTimer = previewItems.length ? window.setTimeout(() => {
+      if (token !== loadTokens[feedKey] || activeFeed !== feedKey) return;
+      renderFeedItems(previewItems);
+      setFeedStatus('loading', 'Memuat · snapshot');
+      setFeedUpdated(snapshotUpdatedText(getFeedPeriod(feed)));
+    }, 1200) : null;
+
     try {
       const targetUrl = getFeedUrl(feed);
-      const responses = await fetchFeedText(targetUrl, controller.signal);
+      const responses = await fetchFeedText(targetUrl, controller.signal, !!feed.nativeCors);
+      if (previewTimer) window.clearTimeout(previewTimer);
       if (token !== loadTokens[feedKey]) return;
 
       let items = [];
@@ -6074,9 +6155,10 @@
       if (activeFeed === feedKey) {
         if (items.length) renderFeedItems(items); else renderFeedError('Sumber tidak bisa dibaca saat ini.');
         setFeedStatus(status, label);
-        setFeedUpdated(status === 'ok' ? payload.updatedAt : 'Snapshot lokal');
+        setFeedUpdated(status === 'ok' ? payload.updatedAt : snapshotUpdatedText(getFeedPeriod(feed)));
       }
     } catch (err) {
+      if (previewTimer) window.clearTimeout(previewTimer);
       if (token !== loadTokens[feedKey]) return;
       const items = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
       const payload = { items, status: items.length ? 'fallback' : 'error', label: items.length ? 'Snapshot' : 'Gagal', updatedAt: null };
@@ -6084,7 +6166,7 @@
       if (activeFeed === feedKey) {
         if (items.length) renderFeedItems(items); else renderFeedError('Gagal memuat sumber ini.');
         setFeedStatus(payload.status, payload.label);
-        setFeedUpdated(items.length ? 'Snapshot lokal' : null);
+        setFeedUpdated(items.length ? snapshotUpdatedText(getFeedPeriod(feed)) : null);
       }
     }
   }
@@ -6105,6 +6187,24 @@
         activeFeed = key;
         savePrefs();
         syncAndLoadActiveFeed(false);
+      });
+
+      tabs.addEventListener('keydown', (e) => {
+        const buttons = Array.from(tabs.querySelectorAll('.feed-tab'));
+        const idx = buttons.findIndex((b) => b.dataset.feed === activeFeed);
+        if (idx === -1) return;
+        let next = null;
+        if (e.key === 'ArrowRight') next = (idx + 1) % buttons.length;
+        if (e.key === 'ArrowLeft') next = (idx - 1 + buttons.length) % buttons.length;
+        if (e.key === 'Home') next = 0;
+        if (e.key === 'End') next = buttons.length - 1;
+        if (next === null) return;
+        e.preventDefault();
+        const btn = buttons[next];
+        activeFeed = btn.dataset.feed;
+        savePrefs();
+        syncAndLoadActiveFeed(false);
+        btn.focus();
       });
     }
 
@@ -6200,7 +6300,6 @@
     const chips = Array.from(document.querySelectorAll('.header-chip'));
     if (chips[0]) chips[0].textContent = `${langCount} Bahasa`;
     if (chips[1]) chips[1].textContent = `${catCount} Kategori`;
-    if (statsPillText) statsPillText.textContent = `${langCount} bahasa · ${catCount} kategori`;
     const hLang=document.getElementById('headerStatLang');
     const hCat=document.getElementById('headerStatCat');
     const hSrc=document.getElementById('headerStatSrc');
@@ -6293,7 +6392,6 @@
     loadPrefs();
     initTheme();
     initHeaderShortcuts();
-    startClock();
     syncStats();
     initTabs();
     initSearch();

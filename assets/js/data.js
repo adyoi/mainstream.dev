@@ -8424,6 +8424,71 @@ window.MAINSTREAM_DATA = {
         "url": "https://dify.ai/",
         "meta": "Platform aplikasi LLM"
       }
+    ],
+    "githubapi": [
+      {
+        "title": "microsoft / vscode",
+        "url": "https://github.com/microsoft/vscode",
+        "meta": "TypeScript · ★ 175k · Editor kode extensible"
+      },
+      {
+        "title": "ollama / ollama",
+        "url": "https://github.com/ollama/ollama",
+        "meta": "Go · ★ 150k · Jalankan LLM secara lokal"
+      },
+      {
+        "title": "open-webui / open-webui",
+        "url": "https://github.com/open-webui/open-webui",
+        "meta": "Python · ★ 110k · UI untuk LLM lokal"
+      },
+      {
+        "title": "astral-sh / uv",
+        "url": "https://github.com/astral-sh/uv",
+        "meta": "Rust · ★ 80k · Python package manager cepat"
+      },
+      {
+        "title": "vercel / next.js",
+        "url": "https://github.com/vercel/next.js",
+        "meta": "TypeScript · ★ 135k · React framework untuk web"
+      },
+      {
+        "title": "tauri-apps / tauri",
+        "url": "https://github.com/tauri-apps/tauri",
+        "meta": "Rust · ★ 95k · Build desktop app ringan"
+      }
+    ],
+    "hackernews": [
+      {
+        "title": "Show HN: Sinyal tren komunitas untuk ekosistem developer",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi komunitas · Hacker News front page"
+      },
+      {
+        "title": "Ask HN: Alat open source apa yang paling sering Anda pakai?",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi komunitas · Hacker News"
+      },
+      {
+        "title": "SQLite di produksi: pelajaran dari lapangan",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi teknis · Hacker News"
+      },
+      {
+        "title": "Menjalankan LLM lokal dengan nyaman di laptop",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi AI · Hacker News"
+      },
+      {
+        "title": "Mengapa Rust makin dipakai untuk tooling developer",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi teknis · Hacker News"
+      },
+      {
+        "title": "Panduan membangun aplikasi web yang tangguh",
+        "url": "https://news.ycombinator.com/",
+        "meta": "Diskusi engineering · Hacker News"
+      }
     ]
-  }
+  },
+  "FALLBACK_SNAPSHOT_DATE": "2026-12"
 };

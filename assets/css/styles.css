@@ -908,6 +908,14 @@ html[data-theme="light"] .brand-mark {
   background: rgba(122, 162, 247, 0.12);
   color: #7aa2f7;
 }
+.trend-source-icon-api {
+  background: rgba(110, 231, 183, 0.12);
+  color: #6ee7b7;
+}
+.trend-source-icon-hn {
+  background: rgba(255, 153, 0, 0.12);
+  color: #ff9900;
+}
 .trend-source-icon-generic {
   background: rgba(110, 231, 183, 0.10);
   color: var(--accent);
@@ -1789,6 +1797,13 @@ html[data-theme="light"] .header-chip-btn:hover { background: rgba(15,23,42,0.04
 html[data-theme="light"] .header-chip-btn.active { border-color: rgba(15,159,110,0.35); }
 
 /* Light theme: cards & loading */
+html[data-theme="light"] .trend-source-icon-gh {
+  background: rgba(15, 23, 42, 0.06);
+  color: #1f2937;
+  border-color: rgba(15, 23, 42, 0.10);
+}
+html[data-theme="light"] .trend-source-icon-hn { color: #c2410c; }
+html[data-theme="light"] .trend-source-icon-api { color: #0f9f6e; }
 html[data-theme="light"] .lang-card:hover {
   background: #f8fbff;
   border-color: rgba(15, 159, 110, 0.28);
