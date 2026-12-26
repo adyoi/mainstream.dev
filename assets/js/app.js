@@ -6009,9 +6009,10 @@
     feedControllers[feedKey] = controller;
 
     if (!force && feedCache[cacheKey] && activeFeed === feedKey) {
-      renderFeedItems(feedCache[cacheKey].items);
-      setFeedStatus(feedCache[cacheKey].status, feedCache[cacheKey].label);
-      setFeedUpdated(feedCache[cacheKey].updatedAt);
+      const cached = feedCache[cacheKey];
+      renderFeedItems(cached.items);
+      setFeedStatus(cached.status, cached.label);
+      setFeedUpdated(cached.status === 'ok' ? cached.updatedAt : 'Snapshot lokal');
       return;
     }
     if (!force && activeFeed === feedKey) {
