@@ -87,6 +87,9 @@
         if (typeof prefs.producthuntPeriod === 'string' && ['daily','weekly','monthly'].includes(prefs.producthuntPeriod)) {
           producthuntPeriod = prefs.producthuntPeriod;
         }
+        if (typeof prefs.upstarPeriod === 'string' && ['daily','weekly','monthly'].includes(prefs.upstarPeriod)) {
+          upstarPeriod = prefs.upstarPeriod;
+        }
         if (typeof prefs.activeFeed === 'string' && FEEDS[prefs.activeFeed]) {
           activeFeed = prefs.activeFeed;
         }
@@ -116,7 +119,7 @@
 
   function savePrefs() {
     try {
-      const prefs = { activeCategory, viewMode, githubPeriod, trendshiftPeriod, producthuntPeriod, activeFeed, searchQuery, globalSearch, searchScope, sortMode, officialOnly, themeMode };
+      const prefs = { activeCategory, viewMode, githubPeriod, trendshiftPeriod, producthuntPeriod, upstarPeriod, activeFeed, searchQuery, globalSearch, searchScope, sortMode, officialOnly, themeMode };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
     } catch (_) {
       // ignore storage errors
@@ -4820,6 +4823,7 @@
   let githubPeriod = 'daily';
   let trendshiftPeriod = 'daily'; // default Trendshift: daily
   let producthuntPeriod = 'daily';
+  let upstarPeriod = 'weekly';
   let activeFeed = 'github';
   const feedCache = {};
 
@@ -4833,11 +4837,10 @@
     return map[p];
   }
 
-  function getGithubApiUrl(period) {
-    const p = ['daily', 'weekly', 'monthly'].includes(period || githubPeriod) ? (period || githubPeriod) : 'daily';
-    const days = { daily: 2, weekly: 7, monthly: 30 };
-    const since = new Date(Date.now() - days[p] * 86400000).toISOString().slice(0, 10);
-    return 'https://api.github.com/search/repositories?q=' + encodeURIComponent('created:>' + since) + '&sort=stars&order=desc&per_page=8';
+  function getUpstarUrl(period) {
+    const p = ['daily', 'weekly', 'monthly'].includes(period || upstarPeriod) ? (period || upstarPeriod) : 'weekly';
+    const base = 'https://upstar.dev/';
+    return p === 'weekly' ? base : (base + '?period=' + encodeURIComponent(p));
   }
 
   function getTrendshiftUrl(period) {
@@ -4869,28 +4872,17 @@
       setPeriod(p) { githubPeriod = p; },
       parser: parseGitHubTrending
     },
-    githubapi: {
-      key: 'githubapi',
-      name: 'GitHub API',
-      get url() { return getGithubApiUrl(githubPeriod); },
-      get sub() { return 'api.github.com/search · ' + githubPeriod; },
-      desc: 'Repository baru dengan pertumbuhan star tercepat via GitHub Search API (CORS langsung).',
-      icon: 'api',
-      nativeCors: true,
+    upstar: {
+      key: 'upstar',
+      name: 'Upstar',
+      get url() { return getUpstarUrl(upstarPeriod); },
+      get sub() { return 'upstar.dev · ' + upstarPeriod; },
+      desc: 'Repo GitHub yang naik tercepat berdasarkan star velocity (Upstar).',
+      icon: 'up',
       periods: ['daily', 'weekly', 'monthly'],
-      get period() { return githubPeriod; },
-      setPeriod(p) { githubPeriod = p; },
-      parser: parseGitHubApi
-    },
-    hackernews: {
-      key: 'hackernews',
-      name: 'Hacker News',
-      url: 'https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=8',
-      sub: 'hn.algolia.com · front page',
-      desc: 'Cerita & diskusi teratas di Hacker News melalui Algolia API (CORS langsung).',
-      icon: 'hn',
-      nativeCors: true,
-      parser: parseHackerNewsApi
+      get period() { return upstarPeriod; },
+      setPeriod(p) { upstarPeriod = p; },
+      parser: parseUpstar
     },
     producthunt: {
       key: 'producthunt',
@@ -5076,8 +5068,7 @@
       open: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
       gem: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3l6 5-6 13L6 8l6-5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M6 8h12" stroke="currentColor" stroke-width="1.5"/></svg>',
       rank: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 19V9M12 19V5M19 19v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
-      api: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-      hn: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 5h16M6 5l2.5 10L12 10l3.5 5L18 5M12 15v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+      up: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 7h-4v8H9v-8H5l7-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 20h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>'
     };
     return icons[icon] || icons.open;
   }
@@ -5086,8 +5077,7 @@
       github: 'trend-source-icon-gh',
       producthunt: 'trend-source-icon-ph',
       trendshift: 'trend-source-icon-ts',
-      githubapi: 'trend-source-icon-api',
-      hackernews: 'trend-source-icon-hn'
+      upstar: 'trend-source-icon-up'
     };
     return map[key] || 'trend-source-icon-generic';
   }
@@ -5182,9 +5172,9 @@
     }, timeoutMs, parentSignal).then((text) => ({ text, via }));
   }
 
-  function fetchFeedText(targetUrl, parentSignal, nativeCors) {
-    // Sumber CORS-native cukup diambil langsung; sisanya jalankan direct + proxy
-    // secara paralel. Selesai segera setelah ada hasil pertama, batalkan sisanya.
+  function fetchFeedText(targetUrl, parentSignal) {
+    // Jalankan direct + proxy secara paralel. Selesai segera setelah ada hasil
+    // pertama (dengan jeda singkat untuk mengumpulkan alternatif), batalkan sisanya.
     const controller = new AbortController();
     const onParentAbort = () => controller.abort();
     if (parentSignal) {
@@ -5192,15 +5182,13 @@
       else parentSignal.addEventListener('abort', onParentAbort, { once: true });
     }
     const signals = parentSignal ? [parentSignal, controller.signal] : [controller.signal];
-    const attempts = nativeCors
-      ? [attemptText(targetUrl, 'direct', 8000, signals)]
-      : [
-          attemptText(targetUrl, 'direct', 6000, signals),
-          ...PROXY_BUILDERS.map((build) => {
-            const item = build(targetUrl);
-            return attemptText(item.url, item.via, 6500, signals);
-          })
-        ];
+    const attempts = [
+      attemptText(targetUrl, 'direct', 6000, signals),
+      ...PROXY_BUILDERS.map((build) => {
+        const item = build(targetUrl);
+        return attemptText(item.url, item.via, 6500, signals);
+      })
+    ];
 
     return new Promise((resolve, reject) => {
       const results = [];
@@ -5235,42 +5223,51 @@
     });
   }
 
-  function parseGitHubApi(text) {
+  function parseUpstar(html) {
     const items = [];
-    try {
-      const data = JSON.parse(String(text || ''));
-      (data.items || []).slice(0, 8).forEach((repo) => {
-        const title = cleanText(repo.full_name || '').replace(/\s*\/\s*/g, ' / ');
-        const url = cleanText(repo.html_url || '');
-        if (!title || !/^https?:\/\//i.test(url)) return;
-        const parts = [];
-        if (repo.language) parts.push(repo.language);
-        if (typeof repo.stargazers_count === 'number') parts.push('★ ' + repo.stargazers_count.toLocaleString('id-ID'));
-        if (repo.description) parts.push(String(repo.description).slice(0, 90));
-        items.push({ title, url, meta: parts.join(' · ') || 'Repository populer di GitHub' });
-      });
-    } catch (_) {}
-    return items;
-  }
+    const seen = new Set();
+    const push = (title, url, meta) => {
+      title = cleanText(title).replace(/\s*\/\s*/g, ' / ');
+      url = String(url || '').trim();
+      if (!title || !url) return;
+      const key = title.toLowerCase();
+      if (seen.has(key)) return;
+      seen.add(key);
+      items.push({ title, url, meta: cleanText(meta) });
+    };
 
-  function parseHackerNewsApi(text) {
-    const items = [];
     try {
-      const data = JSON.parse(String(text || ''));
-      (data.hits || []).slice(0, 8).forEach((hit) => {
-        const title = cleanText(hit.title || hit.story_title || '');
-        const url = cleanText(hit.url || hit.story_url || '') || (hit.objectID ? 'https://news.ycombinator.com/item?id=' + encodeURIComponent(hit.objectID) : '');
-        if (!title || !/^https?:\/\//i.test(url)) return;
+      const doc = new DOMParser().parseFromString(String(html || ''), 'text/html');
+      const rows = doc.querySelectorAll('li[data-repo], [data-repo]');
+      rows.forEach((row) => {
+        if (items.length >= 10) return;
+        const repo = row.getAttribute('data-repo') || '';
+        const a = row.querySelector('a.u-repo-name[href], a[href^="/r/"]');
+        const href = (a && a.getAttribute('href')) || (repo ? '/r/' + repo : '');
+        const m = href.match(/\/r\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)/);
+        const full = m ? (m[1] + ' / ' + m[2]) : cleanText(repo).replace('/', ' / ');
+        if (!full || !full.includes('/')) return;
+        const lang = cleanText(row.querySelector('.u-lang-tag')?.textContent || '').replace(/^[^A-Za-z0-9+#]+/, '');
+        const stars = cleanText(row.querySelector('.u-tot')?.textContent || '');
+        const desc = cleanText(row.querySelector('.u-desc')?.textContent || '');
+        const topic = cleanText(row.querySelector('.u-tin')?.textContent || '');
         const parts = [];
-        if (typeof hit.points === 'number') parts.push('▲ ' + hit.points + ' poin');
-        if (typeof hit.num_comments === 'number') parts.push(hit.num_comments + ' komentar');
-        if (hit.created_at) {
-          try { parts.push(new Date(hit.created_at).toLocaleDateString('id-ID', { day: '2-digit', month: 'short' })); } catch (_) {}
-        }
-        items.push({ title, url, meta: parts.join(' · ') || 'Hacker News front page' });
+        if (lang) parts.push(lang);
+        if (stars) parts.push('★ ' + stars.replace(/\s*stars?\s*/i, '').trim());
+        if (topic) parts.push(topic);
+        if (desc) parts.push(desc.length > 90 ? desc.slice(0, 87) + '...' : desc);
+        push(full, 'https://github.com/' + full.replace(/\s*\/\s*/g, '/'), parts.join(' · '));
       });
     } catch (_) {}
-    return items;
+
+    if (items.length === 0) {
+      const re = /\/r\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)/g;
+      let mm;
+      while ((mm = re.exec(String(html || ''))) !== null && items.length < 10) {
+        push(mm[1] + ' / ' + mm[2], 'https://github.com/' + mm[1] + '/' + mm[2], 'Trending di Upstar');
+      }
+    }
+    return items.slice(0, 10);
   }
 
   function parseGitHubTrending(html) {
@@ -6003,7 +6000,6 @@
     };
 
     run(() => (feed.parser || ((h)=>parseGenericLinks(h, baseUrl)))(text), 'parser');
-    if (feed.nativeCors) return tryList.length ? tryList[0].arr.slice(0, 10) : [];
     // If specific parser failed, try generic HTML heuristics
     if (feed.parser && feed.parser !== parseGenericLinks) run(() => parseGenericLinks(text, baseUrl), 'generic');
     // Embedded JSON (Next.js/Nuxt/JSON-LD/raw repo blobs)
@@ -6111,19 +6107,9 @@
       setFeedUpdated(null);
     }
 
-    // Tampilkan snapshot lebih dulu bila live belum selesai dalam 1,2 detik.
-    const previewItems = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
-    const previewTimer = previewItems.length ? window.setTimeout(() => {
-      if (token !== loadTokens[feedKey] || activeFeed !== feedKey) return;
-      renderFeedItems(previewItems);
-      setFeedStatus('loading', 'Memuat · snapshot');
-      setFeedUpdated(snapshotUpdatedText(getFeedPeriod(feed)));
-    }, 1200) : null;
-
     try {
       const targetUrl = getFeedUrl(feed);
-      const responses = await fetchFeedText(targetUrl, controller.signal, !!feed.nativeCors);
-      if (previewTimer) window.clearTimeout(previewTimer);
+      const responses = await fetchFeedText(targetUrl, controller.signal);
       if (token !== loadTokens[feedKey]) return;
 
       let items = [];
@@ -6158,7 +6144,6 @@
         setFeedUpdated(status === 'ok' ? payload.updatedAt : snapshotUpdatedText(getFeedPeriod(feed)));
       }
     } catch (err) {
-      if (previewTimer) window.clearTimeout(previewTimer);
       if (token !== loadTokens[feedKey]) return;
       const items = normalizeFeedItems(FALLBACK_TRENDS[feedKey] || []);
       const payload = { items, status: items.length ? 'fallback' : 'error', label: items.length ? 'Snapshot' : 'Gagal', updatedAt: null };

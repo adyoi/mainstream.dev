@@ -8073,36 +8073,36 @@ window.MAINSTREAM_DATA = {
         "meta": "Rust · Build desktop app ringan"
       }
     ],
-    "producthunt": [
+    "upstar": [
       {
-        "title": "Cursor",
-        "url": "https://www.producthunt.com/posts/cursor",
-        "meta": "AI code editor untuk produktivitas developer"
+        "title": "NVIDIA / NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "meta": "Python ? ? 13.1k ? NVIDIA Open Computer Agent"
       },
       {
-        "title": "Supabase",
-        "url": "https://www.producthunt.com/posts/supabase",
-        "meta": "Open source Firebase alternative"
+        "title": "yetone / alma",
+        "url": "https://github.com/yetone/alma",
+        "meta": "Rust ? AI agent untuk desktop"
       },
       {
-        "title": "Raycast",
-        "url": "https://www.producthunt.com/posts/raycast",
-        "meta": "Launcher produktivitas untuk Mac"
+        "title": "anthropics / rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "meta": "TypeScript ? Tooling developer"
       },
       {
-        "title": "Warp",
-        "url": "https://www.producthunt.com/posts/warp",
-        "meta": "Terminal modern untuk developer"
+        "title": "openai / jillclimb",
+        "url": "https://github.com/openai/jillclimb",
+        "meta": "Open source project trending"
       },
       {
-        "title": "Linear",
-        "url": "https://www.producthunt.com/posts/linear",
-        "meta": "Issue tracking untuk tim produk"
+        "title": "stablyai / orca",
+        "url": "https://github.com/stablyai/orca",
+        "meta": "Developer tooling / AI workflow"
       },
       {
-        "title": "Vercel",
-        "url": "https://www.producthunt.com/posts/vercel",
-        "meta": "Platform frontend untuk deploy cepat"
+        "title": "shellus / phonelink",
+        "url": "https://github.com/shellus/phonelink",
+        "meta": "Integrasi perangkat & workflow"
       }
     ],
     "trendshift": [
@@ -8135,6 +8135,102 @@ window.MAINSTREAM_DATA = {
         "title": "AppFlowy-IO / AppFlowy",
         "url": "https://trendshift.io/repositories/1232",
         "meta": "Alternatif open source untuk Notion"
+      }
+    ],
+    "opentrend": [
+      {
+        "title": "OpenTrend Ranking",
+        "url": "https://opentrend.org/ranking",
+        "meta": "Ranking proyek open source yang sedang naik daun"
+      },
+      {
+        "title": "microsoft / vscode",
+        "url": "https://github.com/microsoft/vscode",
+        "meta": "TypeScript · Editor kode extensible"
+      },
+      {
+        "title": "ollama / ollama",
+        "url": "https://github.com/ollama/ollama",
+        "meta": "Go · Jalankan LLM secara lokal"
+      },
+      {
+        "title": "astral-sh / uv",
+        "url": "https://github.com/astral-sh/uv",
+        "meta": "Rust · Python package manager super cepat"
+      },
+      {
+        "title": "vercel / next.js",
+        "url": "https://github.com/vercel/next.js",
+        "meta": "TypeScript · React framework untuk web"
+      },
+      {
+        "title": "tauri-apps / tauri",
+        "url": "https://github.com/tauri-apps/tauri",
+        "meta": "Rust · Build desktop app ringan"
+      }
+    ],
+    "reporanker": [
+      {
+        "title": "RepoRanker Leaderboard",
+        "url": "https://reporanker.com/leaderboard",
+        "meta": "Leaderboard repository berdasarkan popularitas"
+      },
+      {
+        "title": "microsoft / vscode",
+        "url": "https://github.com/microsoft/vscode",
+        "meta": "TypeScript · Editor kode extensible"
+      },
+      {
+        "title": "ollama / ollama",
+        "url": "https://github.com/ollama/ollama",
+        "meta": "Go · Jalankan LLM secara lokal"
+      },
+      {
+        "title": "vercel / next.js",
+        "url": "https://github.com/vercel/next.js",
+        "meta": "TypeScript · React framework untuk web"
+      },
+      {
+        "title": "tauri-apps / tauri",
+        "url": "https://github.com/tauri-apps/tauri",
+        "meta": "Rust · Build desktop app ringan"
+      },
+      {
+        "title": "astral-sh / uv",
+        "url": "https://github.com/astral-sh/uv",
+        "meta": "Rust · Python package manager super cepat"
+      }
+    ],
+    "gitgem": [
+      {
+        "title": "GitGem",
+        "url": "https://gitgem.dev/",
+        "meta": "Temuan repo/project open source menarik"
+      },
+      {
+        "title": "open-webui / open-webui",
+        "url": "https://github.com/open-webui/open-webui",
+        "meta": "Python · UI untuk LLM lokal"
+      },
+      {
+        "title": "astral-sh / uv",
+        "url": "https://github.com/astral-sh/uv",
+        "meta": "Rust · Python package manager super cepat"
+      },
+      {
+        "title": "usebruno / bruno",
+        "url": "https://github.com/usebruno/bruno",
+        "meta": "JavaScript · API client alternatif Postman"
+      },
+      {
+        "title": "shadcn-ui / ui",
+        "url": "https://github.com/shadcn-ui/ui",
+        "meta": "TypeScript · Komponen UI reusable"
+      },
+      {
+        "title": "AppFlowy-IO / AppFlowy",
+        "url": "https://github.com/AppFlowy-IO/AppFlowy",
+        "meta": "Flutter/Rust · Alternatif open source Notion"
       }
     ],
     "starhistory": [
@@ -8199,102 +8295,6 @@ window.MAINSTREAM_DATA = {
         "title": "shadcn-ui / ui",
         "url": "https://github.com/shadcn-ui/ui",
         "meta": "TypeScript · Komponen UI reusable"
-      }
-    ],
-    "opentrend": [
-      {
-        "title": "OpenTrend Ranking",
-        "url": "https://opentrend.org/ranking",
-        "meta": "Ranking proyek open source yang sedang naik daun"
-      },
-      {
-        "title": "microsoft / vscode",
-        "url": "https://github.com/microsoft/vscode",
-        "meta": "TypeScript · Editor kode extensible"
-      },
-      {
-        "title": "ollama / ollama",
-        "url": "https://github.com/ollama/ollama",
-        "meta": "Go · Jalankan LLM secara lokal"
-      },
-      {
-        "title": "astral-sh / uv",
-        "url": "https://github.com/astral-sh/uv",
-        "meta": "Rust · Python package manager super cepat"
-      },
-      {
-        "title": "vercel / next.js",
-        "url": "https://github.com/vercel/next.js",
-        "meta": "TypeScript · React framework untuk web"
-      },
-      {
-        "title": "tauri-apps / tauri",
-        "url": "https://github.com/tauri-apps/tauri",
-        "meta": "Rust · Build desktop app ringan"
-      }
-    ],
-    "gitgem": [
-      {
-        "title": "GitGem",
-        "url": "https://gitgem.dev/",
-        "meta": "Temuan repo/project open source menarik"
-      },
-      {
-        "title": "open-webui / open-webui",
-        "url": "https://github.com/open-webui/open-webui",
-        "meta": "Python · UI untuk LLM lokal"
-      },
-      {
-        "title": "astral-sh / uv",
-        "url": "https://github.com/astral-sh/uv",
-        "meta": "Rust · Python package manager super cepat"
-      },
-      {
-        "title": "usebruno / bruno",
-        "url": "https://github.com/usebruno/bruno",
-        "meta": "JavaScript · API client alternatif Postman"
-      },
-      {
-        "title": "shadcn-ui / ui",
-        "url": "https://github.com/shadcn-ui/ui",
-        "meta": "TypeScript · Komponen UI reusable"
-      },
-      {
-        "title": "AppFlowy-IO / AppFlowy",
-        "url": "https://github.com/AppFlowy-IO/AppFlowy",
-        "meta": "Flutter/Rust · Alternatif open source Notion"
-      }
-    ],
-    "reporanker": [
-      {
-        "title": "RepoRanker Leaderboard",
-        "url": "https://reporanker.com/leaderboard",
-        "meta": "Leaderboard repository berdasarkan popularitas"
-      },
-      {
-        "title": "microsoft / vscode",
-        "url": "https://github.com/microsoft/vscode",
-        "meta": "TypeScript · Editor kode extensible"
-      },
-      {
-        "title": "ollama / ollama",
-        "url": "https://github.com/ollama/ollama",
-        "meta": "Go · Jalankan LLM secara lokal"
-      },
-      {
-        "title": "vercel / next.js",
-        "url": "https://github.com/vercel/next.js",
-        "meta": "TypeScript · React framework untuk web"
-      },
-      {
-        "title": "tauri-apps / tauri",
-        "url": "https://github.com/tauri-apps/tauri",
-        "meta": "Rust · Build desktop app ringan"
-      },
-      {
-        "title": "astral-sh / uv",
-        "url": "https://github.com/astral-sh/uv",
-        "meta": "Rust · Python package manager super cepat"
       }
     ],
     "libhunt": [
@@ -8425,68 +8425,36 @@ window.MAINSTREAM_DATA = {
         "meta": "Platform aplikasi LLM"
       }
     ],
-    "githubapi": [
+    "producthunt": [
       {
-        "title": "microsoft / vscode",
-        "url": "https://github.com/microsoft/vscode",
-        "meta": "TypeScript · ★ 175k · Editor kode extensible"
+        "title": "Cursor",
+        "url": "https://www.producthunt.com/posts/cursor",
+        "meta": "AI code editor untuk produktivitas developer"
       },
       {
-        "title": "ollama / ollama",
-        "url": "https://github.com/ollama/ollama",
-        "meta": "Go · ★ 150k · Jalankan LLM secara lokal"
+        "title": "Supabase",
+        "url": "https://www.producthunt.com/posts/supabase",
+        "meta": "Open source Firebase alternative"
       },
       {
-        "title": "open-webui / open-webui",
-        "url": "https://github.com/open-webui/open-webui",
-        "meta": "Python · ★ 110k · UI untuk LLM lokal"
+        "title": "Raycast",
+        "url": "https://www.producthunt.com/posts/raycast",
+        "meta": "Launcher produktivitas untuk Mac"
       },
       {
-        "title": "astral-sh / uv",
-        "url": "https://github.com/astral-sh/uv",
-        "meta": "Rust · ★ 80k · Python package manager cepat"
+        "title": "Warp",
+        "url": "https://www.producthunt.com/posts/warp",
+        "meta": "Terminal modern untuk developer"
       },
       {
-        "title": "vercel / next.js",
-        "url": "https://github.com/vercel/next.js",
-        "meta": "TypeScript · ★ 135k · React framework untuk web"
+        "title": "Linear",
+        "url": "https://www.producthunt.com/posts/linear",
+        "meta": "Issue tracking untuk tim produk"
       },
       {
-        "title": "tauri-apps / tauri",
-        "url": "https://github.com/tauri-apps/tauri",
-        "meta": "Rust · ★ 95k · Build desktop app ringan"
-      }
-    ],
-    "hackernews": [
-      {
-        "title": "Show HN: Sinyal tren komunitas untuk ekosistem developer",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi komunitas · Hacker News front page"
-      },
-      {
-        "title": "Ask HN: Alat open source apa yang paling sering Anda pakai?",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi komunitas · Hacker News"
-      },
-      {
-        "title": "SQLite di produksi: pelajaran dari lapangan",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi teknis · Hacker News"
-      },
-      {
-        "title": "Menjalankan LLM lokal dengan nyaman di laptop",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi AI · Hacker News"
-      },
-      {
-        "title": "Mengapa Rust makin dipakai untuk tooling developer",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi teknis · Hacker News"
-      },
-      {
-        "title": "Panduan membangun aplikasi web yang tangguh",
-        "url": "https://news.ycombinator.com/",
-        "meta": "Diskusi engineering · Hacker News"
+        "title": "Vercel",
+        "url": "https://www.producthunt.com/posts/vercel",
+        "meta": "Platform frontend untuk deploy cepat"
       }
     ]
   },

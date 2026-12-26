@@ -44,7 +44,7 @@
         <div class="header-stats" id="headerStats" aria-label="Ringkasan">
           <button type="button" class="header-chip header-chip-btn" id="headerStatLang">25 Bahasa</button>
           <button type="button" class="header-chip header-chip-btn" id="headerStatCat">36 Kategori</button>
-          <button type="button" class="header-chip header-chip-btn" id="headerStatSrc">14 Sumber tren</button>
+          <button type="button" class="header-chip header-chip-btn" id="headerStatSrc">13 Sumber tren</button>
         </div>
       </div>
 
@@ -78,7 +78,7 @@
           <span class="stat-label">Kategori</span>
         </div>
         <div class="stat">
-          <span class="stat-value" id="statSources">14</span>
+          <span class="stat-value" id="statSources">13</span>
           <span class="stat-label">Sumber tren</span>
         </div>
       </div>
@@ -340,12 +340,11 @@
       <div class="feed-shell">
         <div class="feed-tabs-head">
           <span class="feed-tabs-label">Pilih sumber</span>
-          <span class="feed-tabs-count" id="feedTabsCount">14 sumber</span>
+          <span class="feed-tabs-count" id="feedTabsCount">13 sumber</span>
         </div>
         <div class="feed-tabs" id="feedTabs" role="tablist" aria-label="Sumber tren">
           <button class="feed-tab active" type="button" role="tab" aria-controls="panel-feed" aria-selected="true" tabindex="0" data-feed="github" aria-pressed="true">GitHub Trending</button>
-          <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="githubapi" aria-pressed="false">GitHub API</button>
-          <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="hackernews" aria-pressed="false">Hacker News</button>
+          <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="upstar" aria-pressed="false">Upstar</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="trendshift" aria-pressed="false">Trendshift</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="opentrend" aria-pressed="false">OpenTrend</button>
           <button class="feed-tab" type="button" role="tab" aria-controls="panel-feed" aria-selected="false" tabindex="-1" data-feed="reporanker" aria-pressed="false">RepoRanker</button>
@@ -393,7 +392,7 @@
       </div>
       <p class="trends-note">
         <span class="note-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 10.5v5M12 7.5h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span>GitHub API &amp; Hacker News mendukung CORS langsung; sumber lain mencoba <code>fetch()</code> langsung dan proxy CORS secara paralel, dengan hasil live disimpan di sesi browser. Jika akses dibatasi, snapshot kurasi ditampilkan sambil menunggu live — gunakan tautan "Lihat sumber" untuk data terbaru di situs asal.</span>
+        <span>Panel tren mencoba <code>fetch()</code> langsung dan proxy CORS secara paralel, lalu menyimpan hasil live di sesi browser. Jika akses dibatasi, snapshot kurasi ditampilkan — gunakan tautan "Lihat sumber" untuk data terbaru di situs asal.</span>
       </p>
     </section>
   </main>
