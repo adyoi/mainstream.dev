@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:18:14.466Z",
-  "snapshotDate": "2026-12-27",
+  "updatedAt": "2026-12-28T06:38:33.341Z",
+  "snapshotDate": "2026-12-28",
   "sources": {
     "github": {
       "name": "GitHub Trending",
@@ -9,52 +9,52 @@
         {
           "title": "google / GNM",
           "url": "https://github.com/google/GNM",
-          "meta": "Python · ★ 10,549 · fork 975 · 7,764 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+          "meta": "Python · ★ 10,758 · fork 993 · 6,797 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
         },
         {
           "title": "openhackai / OpenHack",
           "url": "https://github.com/openhackai/OpenHack",
-          "meta": "TypeScript · ★ 6,200 · fork 936 · 3,738 stars this week · The #1 Open Source Pentest Harness"
+          "meta": "TypeScript · ★ 6,310 · fork 949 · 3,707 stars this week · The #1 Open Source Pentest Harness"
         },
         {
           "title": "sponsors / Leonxlnx",
           "url": "https://github.com/sponsors/Leonxlnx",
-          "meta": "TypeScript · ★ 14,326 · fork 905 · 8,807 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
+          "meta": "TypeScript · ★ 14,677 · fork 930 · 8,024 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
         },
         {
           "title": "Thysrael / Horizon",
           "url": "https://github.com/Thysrael/Horizon",
-          "meta": "Python · ★ 20,931 · fork 2,828 · 2,691 stars this week · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
+          "meta": "Python · ★ 21,624 · fork 2,882 · 4,365 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
         },
         {
           "title": "deepseek-ai / 3FS",
           "url": "https://github.com/deepseek-ai/3FS",
-          "meta": "C++ · ★ 12,956 · fork 1,357 · 2,021 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
+          "meta": "C++ · ★ 12,992 · fork 1,361 · 2,004 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
         },
         {
           "title": "kalil0321 / reverse-api-engineer",
           "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "meta": "Python · ★ 13,846 · fork 1,276 · 6,164 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+          "meta": "Python · ★ 14,147 · fork 1,319 · 7,331 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
         },
         {
           "title": "sponsors / fastrepl",
           "url": "https://github.com/sponsors/fastrepl",
-          "meta": "Rust · ★ 14,884 · fork 1,085 · 3,827 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+          "meta": "Rust · ★ 14,996 · fork 1,101 · 3,474 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+        },
+        {
+          "title": "sponsors / sickn33",
+          "url": "https://github.com/sponsors/sickn33",
+          "meta": "Python · ★ 55,528 · fork 7,955 · 2,930 stars this week · 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
         },
         {
           "title": "HKUDS / Vibe-Trading",
           "url": "https://github.com/HKUDS/Vibe-Trading",
-          "meta": "Python · ★ 44,278 · fork 6,941 · 3,586 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
+          "meta": "Python · ★ 44,383 · fork 6,954 · 3,217 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
         },
         {
           "title": "mlflow / mlflow",
           "url": "https://github.com/mlflow/mlflow",
-          "meta": "Python · ★ 30,623 · fork 6,866 · 1,207 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
-        },
-        {
-          "title": "sponsors / hacksider",
-          "url": "https://github.com/sponsors/hacksider",
-          "meta": "Python · ★ 102,637 · fork 14,906 · 2,782 stars this week · real time face swap and one-click video deepfake with only a single image"
+          "meta": "Python · ★ 30,663 · fork 6,872 · 1,320 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
         }
       ],
       "periods": {
@@ -64,52 +64,52 @@
             {
               "title": "Thysrael / Horizon",
               "url": "https://github.com/Thysrael/Horizon",
-              "meta": "Python · ★ 20,930 · fork 2,828 · 1,578 stars today · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
+              "meta": "Python · ★ 21,622 · fork 2,882 · 1,579 stars today · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
             },
             {
               "title": "0x0funky / agent-sprite-forge",
               "url": "https://github.com/0x0funky/agent-sprite-forge",
-              "meta": "Python · ★ 8,884 · fork 819 · 770 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
+              "meta": "Python · ★ 9,534 · fork 856 · 770 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
             },
             {
               "title": "Panniantong / Agent-Reach",
               "url": "https://github.com/Panniantong/Agent-Reach",
-              "meta": "Python · ★ 126,542 · fork 11,463 · 1,925 stars today · Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, G..."
+              "meta": "Python · ★ 127,412 · fork 11,531 · 1,913 stars today · Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, G..."
             },
             {
               "title": "sergebulaev / linkedin-skills",
               "url": "https://github.com/sergebulaev/linkedin-skills",
-              "meta": "Python · ★ 7,968 · fork 1,150 · 679 stars today · Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn po..."
+              "meta": "Python · ★ 8,299 · fork 1,165 · 675 stars today · Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn po..."
             },
             {
               "title": "google / or-tools",
               "url": "https://github.com/google/or-tools",
-              "meta": "C++ · ★ 15,909 · fork 2,744 · 645 stars today · Google's Operations Research tools:"
+              "meta": "C++ · ★ 16,136 · fork 2,769 · 649 stars today · Google's Operations Research tools:"
             },
             {
               "title": "opendatalab / MinerU",
               "url": "https://github.com/opendatalab/MinerU",
-              "meta": "Python · ★ 87,091 · fork 7,101 · 962 stars today · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agen..."
+              "meta": "Python · ★ 87,523 · fork 7,124 · 963 stars today · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agen..."
             },
             {
               "title": "google-gemini / demolab",
               "url": "https://github.com/google-gemini/demolab",
-              "meta": "JavaScript · ★ 11,252 · fork 692 · 505 stars today · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+              "meta": "JavaScript · ★ 11,462 · fork 706 · 504 stars today · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
             },
             {
               "title": "openai / whisper",
               "url": "https://github.com/openai/whisper",
-              "meta": "Python · ★ 116,245 · fork 14,111 · 249 stars today · Robust Speech Recognition via Large-Scale Weak Supervision"
+              "meta": "Python · ★ 116,508 · fork 14,129 · 204 stars today · Robust Speech Recognition via Large-Scale Weak Supervision"
             },
             {
               "title": "yushui2022 / Moltskin-Browser",
               "url": "https://github.com/yushui2022/Moltskin-Browser",
-              "meta": "Python · ★ 1,100 · fork 222 · 227 stars today · Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxie..."
+              "meta": "Python · ★ 1,385 · fork 252 · 227 stars today · Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxie..."
             },
             {
               "title": "HeyPuter / everything",
               "url": "https://github.com/HeyPuter/everything",
-              "meta": "JavaScript · ★ 14,271 · fork 1,463 · 1,465 stars today · We're rebuilding and open-sourcing the world’s software from scratch."
+              "meta": "JavaScript · ★ 15,189 · fork 1,524 · 1,529 stars today · We're rebuilding and open-sourcing the world’s software from scratch."
             }
           ]
         },
@@ -119,52 +119,52 @@
             {
               "title": "google / GNM",
               "url": "https://github.com/google/GNM",
-              "meta": "Python · ★ 10,549 · fork 975 · 7,764 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+              "meta": "Python · ★ 10,758 · fork 993 · 6,797 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
             },
             {
               "title": "openhackai / OpenHack",
               "url": "https://github.com/openhackai/OpenHack",
-              "meta": "TypeScript · ★ 6,200 · fork 936 · 3,738 stars this week · The #1 Open Source Pentest Harness"
+              "meta": "TypeScript · ★ 6,310 · fork 949 · 3,707 stars this week · The #1 Open Source Pentest Harness"
             },
             {
               "title": "sponsors / Leonxlnx",
               "url": "https://github.com/sponsors/Leonxlnx",
-              "meta": "TypeScript · ★ 14,326 · fork 905 · 8,807 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
+              "meta": "TypeScript · ★ 14,677 · fork 930 · 8,024 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
             },
             {
               "title": "Thysrael / Horizon",
               "url": "https://github.com/Thysrael/Horizon",
-              "meta": "Python · ★ 20,931 · fork 2,828 · 2,691 stars this week · 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你..."
+              "meta": "Python · ★ 21,624 · fork 2,882 · 4,365 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
             },
             {
               "title": "deepseek-ai / 3FS",
               "url": "https://github.com/deepseek-ai/3FS",
-              "meta": "C++ · ★ 12,956 · fork 1,357 · 2,021 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
+              "meta": "C++ · ★ 12,992 · fork 1,361 · 2,004 stars this week · A high-performance distributed file system designed to address the challenges of AI training and ..."
             },
             {
               "title": "kalil0321 / reverse-api-engineer",
               "url": "https://github.com/kalil0321/reverse-api-engineer",
-              "meta": "Python · ★ 13,846 · fork 1,276 · 6,164 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+              "meta": "Python · ★ 14,147 · fork 1,319 · 7,331 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
             },
             {
               "title": "sponsors / fastrepl",
               "url": "https://github.com/sponsors/fastrepl",
-              "meta": "Rust · ★ 14,884 · fork 1,085 · 3,827 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+              "meta": "Rust · ★ 14,996 · fork 1,101 · 3,474 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+            },
+            {
+              "title": "sponsors / sickn33",
+              "url": "https://github.com/sponsors/sickn33",
+              "meta": "Python · ★ 55,528 · fork 7,955 · 2,930 stars this week · 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds loca..."
             },
             {
               "title": "HKUDS / Vibe-Trading",
               "url": "https://github.com/HKUDS/Vibe-Trading",
-              "meta": "Python · ★ 44,278 · fork 6,941 · 3,586 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
+              "meta": "Python · ★ 44,383 · fork 6,954 · 3,217 stars this week · \"Vibe-Trading: Your Personal Trading Agent\""
             },
             {
               "title": "mlflow / mlflow",
               "url": "https://github.com/mlflow/mlflow",
-              "meta": "Python · ★ 30,623 · fork 6,866 · 1,207 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
-            },
-            {
-              "title": "sponsors / hacksider",
-              "url": "https://github.com/sponsors/hacksider",
-              "meta": "Python · ★ 102,637 · fork 14,906 · 2,782 stars this week · real time face swap and one-click video deepfake with only a single image"
+              "meta": "Python · ★ 30,663 · fork 6,872 · 1,320 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
             }
           ]
         },
@@ -174,52 +174,52 @@
             {
               "title": "BaaRai / ARTEX",
               "url": "https://github.com/BaaRai/ARTEX",
-              "meta": "Go · ★ 54,962 · fork 19,682 · 32,184 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
+              "meta": "Go · ★ 55,408 · fork 19,816 · 31,941 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
             },
             {
               "title": "sponsors / jesdga95",
               "url": "https://github.com/sponsors/jesdga95",
-              "meta": "C++ · ★ 10,465 · fork 1,809 · 8,035 stars this month · Local inference engine optimized for NVIDIA Blackwell"
+              "meta": "C++ · ★ 10,563 · fork 1,831 · 8,194 stars this month · Local inference engine optimized for NVIDIA Blackwell"
             },
             {
               "title": "sponsors / langbot-app",
               "url": "https://github.com/sponsors/langbot-app",
-              "meta": "Python · ★ 27,442 · fork 2,587 · 8,146 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
+              "meta": "Python · ★ 27,536 · fork 2,597 · 8,307 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
             },
             {
               "title": "p-e-w / heretic",
               "url": "https://github.com/p-e-w/heretic",
-              "meta": "Python · ★ 50,104 · fork 11,453 · 6,959 stars this month · Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, a..."
+              "meta": "Python · ★ 50,128 · fork 11,462 · 6,906 stars this month · Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, a..."
             },
             {
               "title": "stablyai / orca",
               "url": "https://github.com/stablyai/orca",
-              "meta": "TypeScript · ★ 216,940 · fork 14,171 · 76,151 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
+              "meta": "TypeScript · ★ 218,087 · fork 14,232 · 75,708 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
             },
             {
               "title": "openai / plugins",
               "url": "https://github.com/openai/plugins",
-              "meta": "JavaScript · ★ 13,345 · fork 1,547 · 4,980 stars this month · OpenAI Plugins"
+              "meta": "JavaScript · ★ 13,369 · fork 1,549 · 5,056 stars this month · OpenAI Plugins"
             },
             {
               "title": "sponsors / VoltAgent",
               "url": "https://github.com/sponsors/VoltAgent",
-              "meta": "★ 147,246 · fork 15,675 · 17,967 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
+              "meta": "★ 147,408 · fork 15,692 · 18,300 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
             },
             {
               "title": "google-gemini / gemini-skills",
               "url": "https://github.com/google-gemini/gemini-skills",
-              "meta": "Python · ★ 8,404 · fork 826 · 3,548 stars this month · Skills for the Gemini API, SDK and model/agent interactions"
+              "meta": "Python · ★ 8,470 · fork 831 · 3,641 stars this month · Skills for the Gemini API, SDK and model/agent interactions"
             },
             {
               "title": "sponsors / mksglu",
               "url": "https://github.com/sponsors/mksglu",
-              "meta": "JavaScript · ★ 44,851 · fork 2,957 · 10,371 stars this month · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and ..."
+              "meta": "JavaScript · ★ 44,910 · fork 2,959 · 10,519 stars this month · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and ..."
             },
             {
               "title": "MengTo / Skills",
               "url": "https://github.com/MengTo/Skills",
-              "meta": "HTML · ★ 14,353 · fork 1,477 · 5,835 stars this month · Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. ..."
+              "meta": "HTML · ★ 14,400 · fork 1,480 · 5,889 stars this month · Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. ..."
             }
           ]
         }
@@ -233,52 +233,52 @@
         {
           "title": "fursonek / smooth",
           "url": "https://github.com/fursonek/smooth",
-          "meta": "Rust · ★ 8.5k · +8,516 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+          "meta": "Rust · ★ 9.3k · +9,262 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
         },
         {
           "title": "yetone / alma",
           "url": "https://github.com/yetone/alma",
-          "meta": "Go · ★ 6.8k · +6,814 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+          "meta": "Go · ★ 7.2k · +7,197 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
         },
         {
           "title": "21ar / open-ui",
           "url": "https://github.com/21ar/open-ui",
-          "meta": "Python · ★ 5.4k · +5,421 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+          "meta": "Python · ★ 5.6k · +5,613 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
         },
         {
           "title": "anomalyco / bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
-          "meta": "C · ★ 4.4k · +4,411 periode ini · A code-first film studio written in Blood"
+          "meta": "C · ★ 4.8k · +4,820 periode ini · A code-first film studio written in Blood"
         },
         {
           "title": "context-dot-dev / blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
-          "meta": "JavaScript · ★ 3.2k · +3,181 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+          "meta": "JavaScript · ★ 3.5k · +3,500 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
         },
         {
           "title": "PycKamil / skyfall",
           "url": "https://github.com/PycKamil/skyfall",
-          "meta": "Swift · ★ 3.2k · +3,153 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
-        },
-        {
-          "title": "localtonet / elio",
-          "url": "https://github.com/localtonet/elio",
-          "meta": "C# · ★ 2.7k · +2,615 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
+          "meta": "Swift · ★ 3.2k · +3,173 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
         },
         {
           "title": "anomalyco / blood",
           "url": "https://github.com/anomalyco/blood",
-          "meta": "C · ★ 16k · +13,307 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+          "meta": "C · ★ 17.2k · +14,507 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+        },
+        {
+          "title": "localtonet / elio",
+          "url": "https://github.com/localtonet/elio",
+          "meta": "C# · ★ 2.7k · +2,618 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
         },
         {
           "title": "dream-num / openworkspace",
           "url": "https://github.com/dream-num/openworkspace",
-          "meta": "TypeScript · ★ 1.6k · +1,548 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+          "meta": "TypeScript · ★ 1.6k · +1,552 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
         },
         {
           "title": "pepedd864 / open-remote",
           "url": "https://github.com/pepedd864/open-remote",
-          "meta": "Dart · ★ 1.3k · +1,349 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
+          "meta": "Dart · ★ 1.4k · +1,358 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
         }
       ],
       "periods": {
@@ -288,52 +288,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 8.5k · +8,516 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 9.3k · +9,262 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 6.8k · +6,814 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 7.2k · +7,197 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "21ar / open-ui",
               "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 5.4k · +5,421 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+              "meta": "Python · ★ 5.6k · +5,613 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 4.4k · +4,411 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 4.8k · +4,820 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 3.2k · +3,181 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 3.5k · +3,500 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3.2k · +3,153 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
-            },
-            {
-              "title": "localtonet / elio",
-              "url": "https://github.com/localtonet/elio",
-              "meta": "C# · ★ 2.7k · +2,615 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
+              "meta": "Swift · ★ 3.2k · +3,173 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
               "title": "anomalyco / blood",
               "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 16k · +13,307 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "C · ★ 17.2k · +14,507 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+            },
+            {
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,618 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.6k · +1,548 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.6k · +1,552 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "pepedd864 / open-remote",
               "url": "https://github.com/pepedd864/open-remote",
-              "meta": "Dart · ★ 1.3k · +1,349 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
+              "meta": "Dart · ★ 1.4k · +1,358 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         },
@@ -343,52 +343,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 8.5k · +8,516 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 9.3k · +9,262 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 6.8k · +6,814 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 7.2k · +7,197 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "21ar / open-ui",
               "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 5.4k · +5,421 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+              "meta": "Python · ★ 5.6k · +5,613 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 4.4k · +4,411 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 4.8k · +4,820 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 3.2k · +3,181 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 3.5k · +3,500 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3.2k · +3,153 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
-            },
-            {
-              "title": "localtonet / elio",
-              "url": "https://github.com/localtonet/elio",
-              "meta": "C# · ★ 2.7k · +2,615 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
+              "meta": "Swift · ★ 3.2k · +3,173 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
               "title": "anomalyco / blood",
               "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 16k · +13,307 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "C · ★ 17.2k · +14,507 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+            },
+            {
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,618 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.6k · +1,548 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.6k · +1,552 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "pepedd864 / open-remote",
               "url": "https://github.com/pepedd864/open-remote",
-              "meta": "Dart · ★ 1.3k · +1,349 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
+              "meta": "Dart · ★ 1.4k · +1,358 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         },
@@ -398,52 +398,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 8.5k · +8,516 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 9.3k · +9,262 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 6.8k · +6,814 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 7.2k · +7,197 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "21ar / open-ui",
               "url": "https://github.com/21ar/open-ui",
-              "meta": "Python · ★ 5.4k · +5,421 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
+              "meta": "Python · ★ 5.6k · +5,613 periode ini · #1 in UI &amp; design systems · A curated collection of real-world UI interactions, motion patterns, and design guides ..."
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 4.4k · +4,411 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 4.8k · +4,820 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 3.2k · +3,181 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 3.5k · +3,500 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "PycKamil / skyfall",
               "url": "https://github.com/PycKamil/skyfall",
-              "meta": "Swift · ★ 3.2k · +3,153 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
-            },
-            {
-              "title": "localtonet / elio",
-              "url": "https://github.com/localtonet/elio",
-              "meta": "C# · ★ 2.7k · +2,615 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
+              "meta": "Swift · ★ 3.2k · +3,173 periode ini · #1 in AI agents · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understan..."
             },
             {
               "title": "anomalyco / blood",
               "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 16k · +13,307 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "C · ★ 17.2k · +14,507 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+            },
+            {
+              "title": "localtonet / elio",
+              "url": "https://github.com/localtonet/elio",
+              "meta": "C# · ★ 2.7k · +2,618 periode ini · #1 in C# &amp; .NET · A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 1.6k · +1,548 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 1.6k · +1,552 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "pepedd864 / open-remote",
               "url": "https://github.com/pepedd864/open-remote",
-              "meta": "Dart · ★ 1.3k · +1,349 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
+              "meta": "Dart · ★ 1.4k · +1,358 periode ini · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop wit..."
             }
           ]
         }
@@ -530,14 +530,14 @@
           "url": "https://trendshift.io/monthly",
           "items": [
             {
-              "title": "maximhq / bifrost",
-              "url": "https://github.com/maximhq/bifrost",
-              "meta": "Bifrost"
-            },
-            {
               "title": "GetBusbar / busbar",
               "url": "https://github.com/GetBusbar/busbar",
-              "meta": "Bifrost"
+              "meta": "Busbar"
+            },
+            {
+              "title": "maximhq / bifrost",
+              "url": "https://github.com/maximhq/bifrost",
+              "meta": "Busbar"
             },
             {
               "title": "liweiyi88 / onedump",
@@ -671,6 +671,11 @@
       "url": "https://gitgem.dev/",
       "items": [
         {
+          "title": "konyok — a local LLM inference engine in Rust for Macs with Apple silicon",
+          "url": "https://t.me/gitgemdev/361",
+          "meta": "Proyek pilihan GitGem"
+        },
+        {
           "title": "linkedin-skills — 12 Claude skills for human-sounding LinkedIn posts",
           "url": "https://t.me/gitgemdev/359",
           "meta": "Proyek pilihan GitGem"
@@ -706,6 +711,11 @@
       "name": "Star History",
       "url": "https://www.star-history.com/blog",
       "items": [
+        {
+          "title": "Star History in 2026: A Year in Review→",
+          "url": "https://www.star-history.com/blog/star-history-2026",
+          "meta": "star-history.com"
+        },
         {
           "title": "How to Use",
           "url": "https://www.star-history.com/blog/how-to-use-github-star-history",
@@ -750,11 +760,6 @@
           "title": "Star History Monthly August 2026 | HarnessAug 31, 2026",
           "url": "https://www.star-history.com/blog/harness",
           "meta": "star-history.com"
-        },
-        {
-          "title": "Star History Monthly July 2026 | Building BlocksJul 31, 2026",
-          "url": "https://www.star-history.com/blog/building-blocks",
-          "meta": "star-history.com"
         }
       ]
     },
@@ -762,6 +767,11 @@
       "name": "HelloGitHub",
       "url": "https://hellogithub.com/rss",
       "items": [
+        {
+          "title": "HelloGitHub 第 129 期",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "meta": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (1)，C++ 项目 (2)，Go 项目 (5)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (4)"
+        },
         {
           "title": "HelloGitHub 第 128 期",
           "url": "https://hellogithub.com/periodical/volume/128",
@@ -806,11 +816,6 @@
           "title": "HelloGitHub 第 120 期",
           "url": "https://hellogithub.com/periodical/volume/120",
           "meta": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (4)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (2)，P"
-        },
-        {
-          "title": "HelloGitHub 第 119 期",
-          "url": "https://hellogithub.com/periodical/volume/119",
-          "meta": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，P"
         }
       ]
     },
@@ -834,18 +839,18 @@
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Acquirebase",
-          "url": "https://startupbase.io/products/acquirebase",
-          "meta": "Produk di StartupBase"
-        },
-        {
-          "title": "Minddory Vocabulary Grammar",
-          "url": "https://startupbase.io/products/minddory-vocabulary-grammar",
+          "title": "Rey The Ai Creator Manager",
+          "url": "https://startupbase.io/products/rey-the-ai-creator-manager",
           "meta": "Produk di StartupBase"
         },
         {
           "title": "Mediaoptim",
           "url": "https://startupbase.io/products/mediaoptim",
+          "meta": "Produk di StartupBase"
+        },
+        {
+          "title": "Minddory Vocabulary Grammar",
+          "url": "https://startupbase.io/products/minddory-vocabulary-grammar",
           "meta": "Produk di StartupBase"
         },
         {
@@ -873,111 +878,61 @@
     "saascity": {
       "name": "SaaSCity",
       "url": "https://saascity.io/",
-      "items": [
-        {
-          "title": "Fleatly",
-          "url": "https://saascity.io/live/fleatly",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "EasySignatureMaker",
-          "url": "https://saascity.io/live/easysignaturemaker",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "YouTubeTranscript.net",
-          "url": "https://saascity.io/live/youtubetranscriptnet",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "APIHub",
-          "url": "https://saascity.io/live/apihub",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "Raileon Business CheckupScore your Google profile, website and email safety vs 3 nearby competitors",
-          "url": "https://raileon.com/tools/business-checkup?ref=saascity.io",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "Productivity",
-          "url": "https://saascity.io/live/category/productivity",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "1Mumble AI8.5K",
-          "url": "https://saascity.io/live/mumble-ai",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "2PixPin8.1K",
-          "url": "https://saascity.io/live/pixpin",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "3VidBG Remover6.6K",
-          "url": "https://saascity.io/live/vidbg-remover",
-          "meta": "saascity.io"
-        },
-        {
-          "title": "4PDFtoMD6.5K",
-          "url": "https://saascity.io/live/pdftomd",
-          "meta": "saascity.io"
-        }
-      ]
+      "items": [],
+      "error": "This operation was aborted"
     },
     "betalist": {
       "name": "BetaList",
       "url": "https://betalist.com/",
       "items": [
         {
-          "title": "Aesop",
-          "url": "https://betalist.com/startups/aesop",
+          "title": "Dubmeet",
+          "url": "https://betalist.com/startups/dubmeet",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Jaah",
+          "url": "https://betalist.com/startups/jaah",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "MySquad",
+          "url": "https://betalist.com/startups/mysquad",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "GoUnhyped",
+          "url": "https://betalist.com/startups/gounhyped",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "FN2",
+          "url": "https://betalist.com/startups/fn2",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Aria",
+          "url": "https://betalist.com/startups/aria",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "AndromedaTrade",
+          "url": "https://betalist.com/startups/andromedatrade",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Structura",
+          "url": "https://betalist.com/startups/structura",
+          "meta": "Startup early-stage di BetaList"
+        },
+        {
+          "title": "Rae",
+          "url": "https://betalist.com/startups/rae",
           "meta": "Startup early-stage di BetaList"
         },
         {
           "title": "Outshot",
           "url": "https://betalist.com/startups/outshot",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "LyricFast",
-          "url": "https://betalist.com/startups/lyricfast",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Kaupr",
-          "url": "https://betalist.com/startups/kaupr",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Aria Ads",
-          "url": "https://betalist.com/startups/aria-ads",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "TikTik",
-          "url": "https://betalist.com/startups/tiktik",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Shiphead",
-          "url": "https://betalist.com/startups/shiphead",
-          "meta": "href=\"/startups/shiphead\"> TestFlight <p class=\"line-clamp-2 text-sm leading-snug text-pretty text-gray-500 dark:te"
-        },
-        {
-          "title": "HypeCrowd",
-          "url": "https://betalist.com/startups/hypecrowd",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "PagePals",
-          "url": "https://betalist.com/startups/pagepals",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Numberline",
-          "url": "https://betalist.com/startups/numberline",
           "meta": "Startup early-stage di BetaList"
         }
       ]
