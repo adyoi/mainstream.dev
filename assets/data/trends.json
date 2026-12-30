@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:31:43.826Z",
+  "updatedAt": "2026-12-30T19:34:21.870Z",
   "snapshotDate": "2026-12-30",
   "sources": {
     "github": {
@@ -9,52 +9,52 @@
         {
           "title": "Thysrael / Horizon",
           "url": "https://github.com/Thysrael/Horizon",
-          "meta": "Python · ★ 24,103 · fork 3,109 · 7,285 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
-        },
-        {
-          "title": "NVIDIA / NOCA",
-          "url": "https://github.com/NVIDIA/NOCA",
-          "meta": "Python · ★ 14,635 · fork 1,315 · 7,007 stars this week · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and termina..."
-        },
-        {
-          "title": "kalil0321 / reverse-api-engineer",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "meta": "Python · ★ 15,572 · fork 1,451 · 8,120 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+          "meta": "Python · ★ 24,504 · fork 3,158 · 7,285 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
         },
         {
           "title": "0x0funky / agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "meta": "Python · ★ 13,664 · fork 1,111 · 5,225 stars this week · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
+          "meta": "Python · ★ 14,628 · fork 1,178 · 5,225 stars this week · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
         },
         {
-          "title": "sponsors / hacksider",
-          "url": "https://github.com/sponsors/hacksider",
-          "meta": "Python · ★ 103,313 · fork 14,971 · 2,906 stars this week · real time face swap and one-click video deepfake with only a single image"
+          "title": "kalil0321 / reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "meta": "Python · ★ 15,983 · fork 1,485 · 8,120 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
         },
         {
-          "title": "sponsors / Leonxlnx",
-          "url": "https://github.com/sponsors/Leonxlnx",
-          "meta": "TypeScript · ★ 15,929 · fork 1,020 · 5,743 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
-        },
-        {
-          "title": "google / GNM",
-          "url": "https://github.com/google/GNM",
-          "meta": "Python · ★ 11,469 · fork 1,058 · 3,589 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+          "title": "NVIDIA / NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "meta": "Python · ★ 14,922 · fork 1,355 · 7,007 stars this week · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and termina..."
         },
         {
           "title": "nextlevelbuilder / ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "meta": "Python · ★ 176,025 · fork 18,206 · 8,920 stars this week · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
+          "meta": "Python · ★ 176,521 · fork 18,235 · 8,920 stars this week · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
         },
         {
-          "title": "mlflow / mlflow",
-          "url": "https://github.com/mlflow/mlflow",
-          "meta": "Python · ★ 30,889 · fork 6,870 · 1,505 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
+          "title": "Panniantong / Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "meta": "Python · ★ 131,170 · fork 11,758 · 6,938 stars this week · Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, G..."
         },
         {
-          "title": "sponsors / fastrepl",
-          "url": "https://github.com/sponsors/fastrepl",
-          "meta": "Rust · ★ 15,384 · fork 1,117 · 2,379 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+          "title": "opendatalab / MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "meta": "Python · ★ 89,552 · fork 7,216 · 3,455 stars this week · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agen..."
+        },
+        {
+          "title": "sergebulaev / linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "meta": "Python · ★ 9,569 · fork 1,229 · 2,594 stars this week · Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn po..."
+        },
+        {
+          "title": "sponsors / hacksider",
+          "url": "https://github.com/sponsors/hacksider",
+          "meta": "Python · ★ 103,517 · fork 14,989 · 2,906 stars this week · real time face swap and one-click video deepfake with only a single image"
+        },
+        {
+          "title": "anhao / ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "meta": "TypeScript · ★ 13,335 · fork 3,390 · 2,195 stars this week · Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Ori..."
         }
       ],
       "periods": {
@@ -62,54 +62,54 @@
           "url": "https://github.com/trending?since=daily",
           "items": [
             {
+              "title": "cursor / plugins",
+              "url": "https://github.com/cursor/plugins",
+              "meta": "TypeScript · ★ 32,399 · fork 3,424 · 2,631 stars today · Cursor plugin specification and official plugins"
+            },
+            {
               "title": "0x0funky / agent-sprite-forge",
               "url": "https://github.com/0x0funky/agent-sprite-forge",
-              "meta": "Python · ★ 13,664 · fork 1,111 · 2,086 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
-            },
-            {
-              "title": "BitterSecurity / Decepticon",
-              "url": "https://github.com/BitterSecurity/Decepticon",
-              "meta": "Python · ★ 30,835 · fork 5,424 · 2,508 stars today · Autonomous Hacking Agent for Red Team"
-            },
-            {
-              "title": "Thysrael / Horizon",
-              "url": "https://github.com/Thysrael/Horizon",
-              "meta": "Python · ★ 24,103 · fork 3,109 · 1,197 stars today · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
-            },
-            {
-              "title": "thisnick / agent-wechat",
-              "url": "https://github.com/thisnick/agent-wechat",
-              "meta": "Rust · ★ 5,452 · fork 2,221 · 1,877 stars today · Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端"
-            },
-            {
-              "title": "shinyobjectz / raea",
-              "url": "https://github.com/shinyobjectz/raea",
-              "meta": "TypeScript · ★ 8,238 · fork 618 · 295 stars today · Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeS..."
-            },
-            {
-              "title": "infiniflow / ragflow",
-              "url": "https://github.com/infiniflow/ragflow",
-              "meta": "Go · ★ 96,841 · fork 11,875 · 280 stars today · RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into..."
-            },
-            {
-              "title": "Panniantong / Agent-Reach",
-              "url": "https://github.com/Panniantong/Agent-Reach",
-              "meta": "Python · ★ 130,668 · fork 11,721 · 1,676 stars today · Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, G..."
+              "meta": "Python · ★ 14,628 · fork 1,178 · 2,252 stars today · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
             },
             {
               "title": "sponsors / mattpocock",
               "url": "https://github.com/sponsors/mattpocock",
-              "meta": "Shell · ★ 361,260 · fork 30,566 · 1,134 stars today · Skills for Real Engineers. Straight from my .agents directory."
+              "meta": "Shell · ★ 362,177 · fork 30,630 · 1,703 stars today · Skills for Real Engineers. Straight from my .agents directory."
+            },
+            {
+              "title": "OpenBMB / VoxCPM",
+              "url": "https://github.com/OpenBMB/VoxCPM",
+              "meta": "Python · ★ 46,578 · fork 5,276 · 487 stars today · VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-t..."
             },
             {
               "title": "pbakaus / impeccable",
               "url": "https://github.com/pbakaus/impeccable",
-              "meta": "Rust · ★ 133,264 · fork 8,164 · 561 stars today · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique a..."
+              "meta": "Rust · ★ 133,835 · fork 8,192 · 1,077 stars today · The design vocabulary for your coding agent. Steer with polish and bolder, review with critique a..."
             },
             {
-              "title": "HeyPuter / everything",
-              "url": "https://github.com/HeyPuter/everything",
-              "meta": "JavaScript · ★ 18,024 · fork 1,725 · 692 stars today · We're rebuilding and open-sourcing the world’s software from scratch."
+              "title": "BitterSecurity / Decepticon",
+              "url": "https://github.com/BitterSecurity/Decepticon",
+              "meta": "Python · ★ 31,824 · fork 5,587 · 2,028 stars today · Autonomous Hacking Agent for Red Team"
+            },
+            {
+              "title": "infiniflow / ragflow",
+              "url": "https://github.com/infiniflow/ragflow",
+              "meta": "Go · ★ 97,142 · fork 11,910 · 626 stars today · RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into..."
+            },
+            {
+              "title": "thisnick / agent-wechat",
+              "url": "https://github.com/thisnick/agent-wechat",
+              "meta": "HTML · ★ 5,764 · fork 2,324 · 978 stars today · Paused. Updates: thisnick.me/updates"
+            },
+            {
+              "title": "sponsors / coreyhaines31",
+              "url": "https://github.com/sponsors/coreyhaines31",
+              "meta": "JavaScript · ★ 69,813 · fork 10,473 · 409 stars today · Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engi..."
+            },
+            {
+              "title": "opendatalab / MinerU",
+              "url": "https://github.com/opendatalab/MinerU",
+              "meta": "Python · ★ 89,552 · fork 7,216 · 487 stars today · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agen..."
             }
           ]
         },
@@ -119,52 +119,52 @@
             {
               "title": "Thysrael / Horizon",
               "url": "https://github.com/Thysrael/Horizon",
-              "meta": "Python · ★ 24,103 · fork 3,109 · 7,285 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
-            },
-            {
-              "title": "NVIDIA / NOCA",
-              "url": "https://github.com/NVIDIA/NOCA",
-              "meta": "Python · ★ 14,635 · fork 1,315 · 7,007 stars this week · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and termina..."
-            },
-            {
-              "title": "kalil0321 / reverse-api-engineer",
-              "url": "https://github.com/kalil0321/reverse-api-engineer",
-              "meta": "Python · ★ 15,572 · fork 1,451 · 8,120 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
+              "meta": "Python · ★ 24,504 · fork 3,158 · 7,285 stars this week · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
             },
             {
               "title": "0x0funky / agent-sprite-forge",
               "url": "https://github.com/0x0funky/agent-sprite-forge",
-              "meta": "Python · ★ 13,664 · fork 1,111 · 5,225 stars this week · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
+              "meta": "Python · ★ 14,628 · fork 1,178 · 5,225 stars this week · Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games y..."
             },
             {
-              "title": "sponsors / hacksider",
-              "url": "https://github.com/sponsors/hacksider",
-              "meta": "Python · ★ 103,313 · fork 14,971 · 2,906 stars this week · real time face swap and one-click video deepfake with only a single image"
+              "title": "kalil0321 / reverse-api-engineer",
+              "url": "https://github.com/kalil0321/reverse-api-engineer",
+              "meta": "Python · ★ 15,983 · fork 1,485 · 8,120 stars this week · Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and O..."
             },
             {
-              "title": "sponsors / Leonxlnx",
-              "url": "https://github.com/sponsors/Leonxlnx",
-              "meta": "TypeScript · ★ 15,929 · fork 1,020 · 5,743 stars this week · Cinematic launch films and motion design from code, directed by your coding agent."
-            },
-            {
-              "title": "google / GNM",
-              "url": "https://github.com/google/GNM",
-              "meta": "Python · ★ 11,469 · fork 1,058 · 3,589 stars this week · An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+              "title": "NVIDIA / NOCA",
+              "url": "https://github.com/NVIDIA/NOCA",
+              "meta": "Python · ★ 14,922 · fork 1,355 · 7,007 stars this week · NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and termina..."
             },
             {
               "title": "nextlevelbuilder / ui-ux-pro-max-skill",
               "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-              "meta": "Python · ★ 176,025 · fork 18,206 · 8,920 stars this week · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
+              "meta": "Python · ★ 176,521 · fork 18,235 · 8,920 stars this week · An AI skill that provides design intelligence for building professional UI/UX across multiple pla..."
             },
             {
-              "title": "mlflow / mlflow",
-              "url": "https://github.com/mlflow/mlflow",
-              "meta": "Python · ★ 30,889 · fork 6,870 · 1,505 stars this week · The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ..."
+              "title": "Panniantong / Agent-Reach",
+              "url": "https://github.com/Panniantong/Agent-Reach",
+              "meta": "Python · ★ 131,170 · fork 11,758 · 6,938 stars this week · Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, G..."
             },
             {
-              "title": "sponsors / fastrepl",
-              "url": "https://github.com/sponsors/fastrepl",
-              "meta": "Rust · ★ 15,384 · fork 1,117 · 2,379 stars this week · Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; nati..."
+              "title": "opendatalab / MinerU",
+              "url": "https://github.com/opendatalab/MinerU",
+              "meta": "Python · ★ 89,552 · fork 7,216 · 3,455 stars this week · Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agen..."
+            },
+            {
+              "title": "sergebulaev / linkedin-skills",
+              "url": "https://github.com/sergebulaev/linkedin-skills",
+              "meta": "Python · ★ 9,569 · fork 1,229 · 2,594 stars this week · Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn po..."
+            },
+            {
+              "title": "sponsors / hacksider",
+              "url": "https://github.com/sponsors/hacksider",
+              "meta": "Python · ★ 103,517 · fork 14,989 · 2,906 stars this week · real time face swap and one-click video deepfake with only a single image"
+            },
+            {
+              "title": "anhao / ai-pose-gallery-zh",
+              "url": "https://github.com/anhao/ai-pose-gallery-zh",
+              "meta": "TypeScript · ★ 13,335 · fork 3,390 · 2,195 stars this week · Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Ori..."
             }
           ]
         },
@@ -174,52 +174,52 @@
             {
               "title": "BitterSecurity / Decepticon",
               "url": "https://github.com/BitterSecurity/Decepticon",
-              "meta": "Python · ★ 30,835 · fork 5,424 · 22,629 stars this month · Autonomous Hacking Agent for Red Team"
+              "meta": "Python · ★ 31,824 · fork 5,587 · 22,629 stars this month · Autonomous Hacking Agent for Red Team"
+            },
+            {
+              "title": "sponsors / Leonxlnx",
+              "url": "https://github.com/sponsors/Leonxlnx",
+              "meta": "TypeScript · ★ 16,294 · fork 1,048 · 14,602 stars this month · Cinematic launch films and motion design from code, directed by your coding agent."
             },
             {
               "title": "google-gemini / demolab",
               "url": "https://github.com/google-gemini/demolab",
-              "meta": "JavaScript · ★ 11,945 · fork 742 · 9,343 stars this month · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+              "meta": "JavaScript · ★ 12,075 · fork 749 · 9,343 stars this month · Skills, prompts, and scripts used to build and reproduce Gemini model demos"
             },
             {
               "title": "sponsors / jesdga95",
               "url": "https://github.com/sponsors/jesdga95",
-              "meta": "C++ · ★ 11,067 · fork 1,930 · 8,607 stars this month · Local inference engine optimized for NVIDIA Blackwell"
+              "meta": "C++ · ★ 11,192 · fork 1,963 · 8,607 stars this month · Local inference engine optimized for NVIDIA Blackwell"
             },
             {
               "title": "BaaRai / ARTEX",
               "url": "https://github.com/BaaRai/ARTEX",
-              "meta": "Go · ★ 58,608 · fork 21,045 · 32,580 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
-            },
-            {
-              "title": "stablyai / orca",
-              "url": "https://github.com/stablyai/orca",
-              "meta": "TypeScript · ★ 223,950 · fork 14,644 · 78,849 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
+              "meta": "Go · ★ 59,532 · fork 21,419 · 32,580 stars this month · ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed fin..."
             },
             {
               "title": "sponsors / langbot-app",
               "url": "https://github.com/sponsors/langbot-app",
-              "meta": "Python · ★ 27,960 · fork 2,630 · 8,715 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
+              "meta": "Python · ★ 28,093 · fork 2,645 · 8,715 stars this month · AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Dis..."
+            },
+            {
+              "title": "stablyai / orca",
+              "url": "https://github.com/stablyai/orca",
+              "meta": "TypeScript · ★ 225,632 · fork 14,741 · 78,849 stars this month · Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)..."
             },
             {
               "title": "openai / plugins",
               "url": "https://github.com/openai/plugins",
-              "meta": "JavaScript · ★ 13,596 · fork 1,580 · 5,229 stars this month · OpenAI Plugins"
+              "meta": "JavaScript · ★ 13,647 · fork 1,583 · 5,229 stars this month · OpenAI Plugins"
             },
             {
               "title": "sponsors / VoltAgent",
               "url": "https://github.com/sponsors/VoltAgent",
-              "meta": "★ 148,976 · fork 15,775 · 19,330 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
+              "meta": "★ 149,292 · fork 15,799 · 19,330 stars this month · A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your proj..."
             },
             {
-              "title": "google-gemini / gemini-skills",
-              "url": "https://github.com/google-gemini/gemini-skills",
-              "meta": "Python · ★ 8,690 · fork 845 · 3,807 stars this month · Skills for the Gemini API, SDK and model/agent interactions"
-            },
-            {
-              "title": "sponsors / mksglu",
-              "url": "https://github.com/sponsors/mksglu",
-              "meta": "JavaScript · ★ 45,251 · fork 2,976 · 10,840 stars this month · Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and ..."
+              "title": "Thysrael / Horizon",
+              "url": "https://github.com/Thysrael/Horizon",
+              "meta": "Python · ★ 24,504 · fork 3,158 · 8,209 stars this month · 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
             }
           ]
         }
@@ -233,52 +233,52 @@
         {
           "title": "fursonek / smooth",
           "url": "https://github.com/fursonek/smooth",
-          "meta": "Rust · ★ 12.4k · +12,355 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+          "meta": "Rust · ★ 13k · +13,032 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
         },
         {
           "title": "yetone / alma",
           "url": "https://github.com/yetone/alma",
-          "meta": "Go · ★ 8.1k · +8,113 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+          "meta": "Go · ★ 8.3k · +8,253 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
         },
         {
           "title": "anomalyco / bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
-          "meta": "C · ★ 7.1k · +7,063 periode ini · A code-first film studio written in Blood"
+          "meta": "C · ★ 7.5k · +7,513 periode ini · A code-first film studio written in Blood"
         },
         {
           "title": "context-dot-dev / blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
-          "meta": "JavaScript · ★ 5.1k · +5,073 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+          "meta": "JavaScript · ★ 5.4k · +5,408 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
         },
         {
           "title": "dkaraush / tinyasr",
           "url": "https://github.com/dkaraush/tinyasr",
-          "meta": "HTML · ★ 7.8k · +7,250 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
-        },
-        {
-          "title": "LiteLoaderCC / LiteloaderCC",
-          "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-          "meta": "JavaScript · ★ 3.2k · +3,192 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
-        },
-        {
-          "title": "anomalyco / blood",
-          "url": "https://github.com/anomalyco/blood",
-          "meta": "C · ★ 24.4k · +19,729 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+          "meta": "HTML · ★ 10.9k · +10,388 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
         },
         {
           "title": "zhinea / tinydroid",
           "url": "https://github.com/zhinea/tinydroid",
-          "meta": "C · ★ 2.7k · +2,674 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+          "meta": "C · ★ 3.5k · +3,461 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+        },
+        {
+          "title": "LiteLoaderCC / LiteloaderCC",
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+          "meta": "JavaScript · ★ 3.3k · +3,321 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
+        },
+        {
+          "title": "everettjf / PocketNT",
+          "url": "https://github.com/everettjf/PocketNT",
+          "meta": "C++ · ★ 3.2k · +3,204 periode ini · #1 in Android · Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-b..."
         },
         {
           "title": "dream-num / openworkspace",
           "url": "https://github.com/dream-num/openworkspace",
-          "meta": "TypeScript · ★ 2.6k · +2,598 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+          "meta": "TypeScript · ★ 2.6k · +2,307 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
         },
         {
           "title": "imetn / homelab-os",
           "url": "https://github.com/imetn/homelab-os",
-          "meta": "Go · ★ 1.2k · +1,202 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+          "meta": "Go · ★ 1.2k · +1,108 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
         }
       ],
       "periods": {
@@ -288,52 +288,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 12.4k · +12,355 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 13k · +13,032 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 8.1k · +8,113 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 8.3k · +8,253 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 7.1k · +7,063 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 7.5k · +7,513 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 5.1k · +5,073 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 5.4k · +5,408 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "dkaraush / tinyasr",
               "url": "https://github.com/dkaraush/tinyasr",
-              "meta": "HTML · ★ 7.8k · +7,250 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
-            },
-            {
-              "title": "LiteLoaderCC / LiteloaderCC",
-              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-              "meta": "JavaScript · ★ 3.2k · +3,192 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
-            },
-            {
-              "title": "anomalyco / blood",
-              "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 24.4k · +19,729 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "HTML · ★ 10.9k · +10,388 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
             },
             {
               "title": "zhinea / tinydroid",
               "url": "https://github.com/zhinea/tinydroid",
-              "meta": "C · ★ 2.7k · +2,674 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+              "meta": "C · ★ 3.5k · +3,461 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+            },
+            {
+              "title": "LiteLoaderCC / LiteloaderCC",
+              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+              "meta": "JavaScript · ★ 3.3k · +3,321 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
+            },
+            {
+              "title": "everettjf / PocketNT",
+              "url": "https://github.com/everettjf/PocketNT",
+              "meta": "C++ · ★ 3.2k · +3,204 periode ini · #1 in Android · Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-b..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 2.6k · +2,598 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 2.6k · +2,307 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "imetn / homelab-os",
               "url": "https://github.com/imetn/homelab-os",
-              "meta": "Go · ★ 1.2k · +1,202 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+              "meta": "Go · ★ 1.2k · +1,108 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
             }
           ]
         },
@@ -343,52 +343,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 12.4k · +12,355 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 13k · +13,032 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 8.1k · +8,113 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 8.3k · +8,253 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 7.1k · +7,063 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 7.5k · +7,513 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 5.1k · +5,073 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 5.4k · +5,408 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "dkaraush / tinyasr",
               "url": "https://github.com/dkaraush/tinyasr",
-              "meta": "HTML · ★ 7.8k · +7,250 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
-            },
-            {
-              "title": "LiteLoaderCC / LiteloaderCC",
-              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-              "meta": "JavaScript · ★ 3.2k · +3,192 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
-            },
-            {
-              "title": "anomalyco / blood",
-              "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 24.4k · +19,729 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "HTML · ★ 10.9k · +10,388 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
             },
             {
               "title": "zhinea / tinydroid",
               "url": "https://github.com/zhinea/tinydroid",
-              "meta": "C · ★ 2.7k · +2,674 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+              "meta": "C · ★ 3.5k · +3,461 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+            },
+            {
+              "title": "LiteLoaderCC / LiteloaderCC",
+              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+              "meta": "JavaScript · ★ 3.3k · +3,321 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
+            },
+            {
+              "title": "everettjf / PocketNT",
+              "url": "https://github.com/everettjf/PocketNT",
+              "meta": "C++ · ★ 3.2k · +3,204 periode ini · #1 in Android · Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-b..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 2.6k · +2,598 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 2.6k · +2,307 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "imetn / homelab-os",
               "url": "https://github.com/imetn/homelab-os",
-              "meta": "Go · ★ 1.2k · +1,202 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+              "meta": "Go · ★ 1.2k · +1,108 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
             }
           ]
         },
@@ -398,52 +398,52 @@
             {
               "title": "fursonek / smooth",
               "url": "https://github.com/fursonek/smooth",
-              "meta": "Rust · ★ 12.4k · +12,355 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+              "meta": "Rust · ★ 13k · +13,032 periode ini · #1 in Windows · A bar, home panel, Start and window switcher for Windows 11, written in Rust"
             },
             {
               "title": "yetone / alma",
               "url": "https://github.com/yetone/alma",
-              "meta": "Go · ★ 8.1k · +8,113 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+              "meta": "Go · ★ 8.3k · +8,253 periode ini · #1 in Coding agents · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
             },
             {
               "title": "anomalyco / bloodshot",
               "url": "https://github.com/anomalyco/bloodshot",
-              "meta": "C · ★ 7.1k · +7,063 periode ini · A code-first film studio written in Blood"
+              "meta": "C · ★ 7.5k · +7,513 periode ini · A code-first film studio written in Blood"
             },
             {
               "title": "context-dot-dev / blood-browser",
               "url": "https://github.com/context-dot-dev/blood-browser",
-              "meta": "JavaScript · ★ 5.1k · +5,073 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
+              "meta": "JavaScript · ★ 5.4k · +5,408 periode ini · #1 in Testing &amp; QA · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwrig..."
             },
             {
               "title": "dkaraush / tinyasr",
               "url": "https://github.com/dkaraush/tinyasr",
-              "meta": "HTML · ★ 7.8k · +7,250 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
-            },
-            {
-              "title": "LiteLoaderCC / LiteloaderCC",
-              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-              "meta": "JavaScript · ★ 3.2k · +3,192 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
-            },
-            {
-              "title": "anomalyco / blood",
-              "url": "https://github.com/anomalyco/blood",
-              "meta": "C · ★ 24.4k · +19,729 periode ini · #1 in Compilers &amp; languages · A stupidly fast language for building anything."
+              "meta": "HTML · ★ 10.9k · +10,388 periode ini · #1 in Speech &amp; voice · Lightweight speech recognition library and collection of quantized INT4 models bringing..."
             },
             {
               "title": "zhinea / tinydroid",
               "url": "https://github.com/zhinea/tinydroid",
-              "meta": "C · ★ 2.7k · +2,674 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+              "meta": "C · ★ 3.5k · +3,461 periode ini · #1 in Emulation · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, withou..."
+            },
+            {
+              "title": "LiteLoaderCC / LiteloaderCC",
+              "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+              "meta": "JavaScript · ★ 3.3k · +3,321 periode ini · #2 in JavaScript · A lightweight plugin framework for the Claude Desktop app, built in with an anti-check ..."
+            },
+            {
+              "title": "everettjf / PocketNT",
+              "url": "https://github.com/everettjf/PocketNT",
+              "meta": "C++ · ★ 3.2k · +3,204 periode ini · #1 in Android · Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-b..."
             },
             {
               "title": "dream-num / openworkspace",
               "url": "https://github.com/dream-num/openworkspace",
-              "meta": "TypeScript · ★ 2.6k · +2,598 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
+              "meta": "TypeScript · ★ 2.6k · +2,307 periode ini · An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, ..."
             },
             {
               "title": "imetn / homelab-os",
               "url": "https://github.com/imetn/homelab-os",
-              "meta": "Go · ★ 1.2k · +1,202 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+              "meta": "Go · ★ 1.2k · +1,108 periode ini · OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
             }
           ]
         }
@@ -530,14 +530,14 @@
           "url": "https://trendshift.io/monthly",
           "items": [
             {
-              "title": "maximhq / bifrost",
-              "url": "https://github.com/maximhq/bifrost",
-              "meta": "Bifrost"
-            },
-            {
               "title": "GetBusbar / busbar",
               "url": "https://github.com/GetBusbar/busbar",
-              "meta": "Bifrost"
+              "meta": "Busbar"
+            },
+            {
+              "title": "maximhq / bifrost",
+              "url": "https://github.com/maximhq/bifrost",
+              "meta": "Busbar"
             },
             {
               "title": "liweiyi88 / onedump",
@@ -671,6 +671,11 @@
       "url": "https://gitgem.dev/",
       "items": [
         {
+          "title": "GCC — the GNU Compiler Collection, mirrored on GitHub",
+          "url": "https://t.me/gitgemdev/379",
+          "meta": "Proyek pilihan GitGem"
+        },
+        {
           "title": "katana — a web crawler that maps endpoints over plain HTTP or in headless Chrome",
           "url": "https://t.me/gitgemdev/376",
           "meta": "Proyek pilihan GitGem"
@@ -708,16 +713,6 @@
         {
           "title": "Cheetah — deterministic multiplayer ECS for Unity, Godot, Unreal and the web",
           "url": "https://t.me/gitgemdev/363",
-          "meta": "Proyek pilihan GitGem"
-        },
-        {
-          "title": "konyok — a local LLM inference engine in Rust for Macs with Apple silicon",
-          "url": "https://t.me/gitgemdev/361",
-          "meta": "Proyek pilihan GitGem"
-        },
-        {
-          "title": "linkedin-skills — 12 Claude skills for human-sounding LinkedIn posts",
-          "url": "https://t.me/gitgemdev/359",
           "meta": "Proyek pilihan GitGem"
         }
       ]
@@ -839,53 +834,53 @@
       "url": "https://startupbase.io/",
       "items": [
         {
-          "title": "Podtext",
-          "url": "https://startupbase.io/products/podtext",
+          "title": "Boomation",
+          "url": "https://startupbase.io/products/boomation",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Clics",
-          "url": "https://startupbase.io/products/clics",
+          "title": "Testee",
+          "url": "https://startupbase.io/products/testee",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Hisar Labs",
-          "url": "https://startupbase.io/products/hisar-labs",
+          "title": "Webextjobs Dev",
+          "url": "https://startupbase.io/products/webextjobs-dev",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Rey The Ai Creator Manager",
-          "url": "https://startupbase.io/products/rey-the-ai-creator-manager",
+          "title": "Acquirebase",
+          "url": "https://startupbase.io/products/acquirebase",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Bateskit",
-          "url": "https://startupbase.io/products/bateskit",
+          "title": "Examparser",
+          "url": "https://startupbase.io/products/examparser",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Budgetpixel Ai",
-          "url": "https://startupbase.io/products/budgetpixel-ai",
+          "title": "Byectrlclick",
+          "url": "https://startupbase.io/products/byectrlclick",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Shipkasa",
-          "url": "https://startupbase.io/products/shipkasa",
+          "title": "Apitube",
+          "url": "https://startupbase.io/products/apitube",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Depost Ai",
-          "url": "https://startupbase.io/products/depost-ai",
+          "title": "Comicwave",
+          "url": "https://startupbase.io/products/comicwave",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Lyronia",
-          "url": "https://startupbase.io/products/lyronia",
+          "title": "Scribe Seo Ai",
+          "url": "https://startupbase.io/products/scribe-seo-ai",
           "meta": "Produk di StartupBase"
         },
         {
-          "title": "Smartx",
-          "url": "https://startupbase.io/products/smartx",
+          "title": "Clipperia",
+          "url": "https://startupbase.io/products/clipperia",
           "meta": "Produk di StartupBase"
         }
       ]
@@ -925,7 +920,7 @@
           "meta": "saascity.io"
         },
         {
-          "title": "1Mumble AI8.6K",
+          "title": "1Mumble AI8.7K",
           "url": "https://saascity.io/live/mumble-ai",
           "meta": "saascity.io"
         },
@@ -935,7 +930,7 @@
           "meta": "saascity.io"
         },
         {
-          "title": "3VidBG Remover6.7K",
+          "title": "3VidBG Remover6.8K",
           "url": "https://saascity.io/live/vidbg-remover",
           "meta": "saascity.io"
         },
@@ -949,58 +944,8 @@
     "betalist": {
       "name": "BetaList",
       "url": "https://betalist.com/",
-      "items": [
-        {
-          "title": "Lava",
-          "url": "https://betalist.com/startups/diamondoctopus",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "AndromedaTrade",
-          "url": "https://betalist.com/startups/andromedatrade",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "SuggestAPI",
-          "url": "https://betalist.com/startups/suggestapi",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "College Essay Grader",
-          "url": "https://betalist.com/startups/college-essay-grader",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "FN2",
-          "url": "https://betalist.com/startups/fn2",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Tarca",
-          "url": "https://betalist.com/startups/tarca",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "BrandPush.co",
-          "url": "https://betalist.com/startups/brandpush-co",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Commune",
-          "url": "https://betalist.com/startups/commune-2",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Outshot",
-          "url": "https://betalist.com/startups/outshot",
-          "meta": "Startup early-stage di BetaList"
-        },
-        {
-          "title": "Rae",
-          "url": "https://betalist.com/startups/rae",
-          "meta": "Startup early-stage di BetaList"
-        }
-      ]
+      "items": [],
+      "error": "HTTP 403"
     }
   }
 }
